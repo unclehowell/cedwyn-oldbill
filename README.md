@@ -4,9 +4,9 @@ The Old Bill app presents a draft damages schedule, ticket desk and double-entry
 
 ## Source and deployment
 
-This repository's `main` branch is the authoritative source for the app. The central `bucklerfamily.estate` split-repository registry assigns it to `/oldbill/` with `public/` as the published root. The unified Cedwyn build assembles the app from this repository; a change merged here does not, by itself, publish the site.
+This repository's `main` branch is the authoritative source for the app. The central `bucklerfamily.estate` split-repository registry assigns it to `/oldbill/` with `public/` as the published root. The active central `unclehowell/bucklerfamily-estate` build assembles this app from its dedicated repository `main` branch; a change merged here does not, by itself, publish the site.
 
-The old `unclehowell/cedwyn:oldbill` branch is a legacy compatibility/build mirror, not the editing source. Site publication is controlled by `unclehowell/cedwyn`'s `build-cedwyn` workflow and its `site` branch. Do not edit the mirror or publish directly from this repository.
+The old `unclehowell/cedwyn:oldbill` branch is a legacy compatibility/build mirror, not the editing source. Site publication is controlled by `unclehowell/bucklerfamily-estate`'s `.github/workflows/build.yml` workflow (historical display name: `build-cedwyn`) and its `site` branch. `unclehowell/cedwyn` is the retired central repository and is not the active build source. Do not edit the mirror or publish directly from this repository.
 
 ## Build and data
 
