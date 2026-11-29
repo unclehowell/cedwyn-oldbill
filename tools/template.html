@@ -161,6 +161,8 @@ section[data-verbatim] blockquote{margin:6px 0;padding:0 0 0 8px;border-left:2px
 </head>
 <body>
 <div class="wrap">
+<h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Old Bill — who gained, who lost</h1>
+<noscript><p class="draft">The figures and interactive scoreboards require JavaScript. Without it, calculated figures are shown as “—”; the source data files are linked below.</p></noscript>
 <p class="sub intro">A draft damages schedule for Great House Farm (Tŷ Mawr): what each party gained, what the family lost, and who to claim from.</p>
 <p class="draft">Draft for legal review — a starting schedule for negotiation, not an assessment by a court.</p>
 
@@ -168,16 +170,16 @@ section[data-verbatim] blockquote{margin:6px 0;padding:0 0 0 8px;border-left:2px
  <div class="comb-wrap" id="combwrap"><svg id="comb" role="img" aria-label="Upper comb: gains by party. Lower comb: the family's losses by head. Coloured lines link each loss to the parties that gained."></svg></div>
  <div class="legend" id="legend"></div>
  <div class="measures">
-  <div class="measure up"><div class="k">▲ Gains (disgorgement)</div><div class="v" id="mG">£0</div><div class="r" id="mGr"></div></div>
-  <div class="measure down"><div class="k">▼ Losses (compensation)</div><div class="v" id="mL">£0</div><div class="r" id="mLr"></div></div>
+  <div class="measure up"><div class="k">▲ Gains (disgorgement)</div><div class="v" id="mG">—</div><div class="r" id="mGr"></div></div>
+  <div class="measure down"><div class="k">▼ Losses (compensation)</div><div class="v" id="mL">—</div><div class="r" id="mLr"></div></div>
  </div>
  <p class="alt">Two measures, never added together: the family elects the higher one against each party. Tap a tooth for its working.</p>
 </section>
 
 <h2 class="sec">The working figure</h2>
 <div class="scen">
- <div class="scard"><h3>Analyst build-up · the working figure</h3><div class="v" id="sA">£0</div><div class="r" id="sAr"></div><ul id="sAl"></ul></div>
- <div class="scard old"><h3>Brief v3 (Feb 2026, superseded)</h3><div class="v" id="sB">£0</div><div class="r" id="sBr"></div><ul id="sBl"></ul></div>
+ <div class="scard"><h3>Analyst build-up · the working figure</h3><div class="v" id="sA">—</div><div class="r" id="sAr"></div><ul id="sAl"></ul></div>
+ <div class="scard old"><h3>Brief v3 (Feb 2026, superseded)</h3><div class="v" id="sB">—</div><div class="r" id="sBr"></div><ul id="sBl"></ul></div>
 </div>
 <details class="recon"><summary>Why the superseded brief was higher</summary><div id="recon"></div><table class="gap" id="gap"></table></details>
 
@@ -196,12 +198,12 @@ section[data-verbatim] blockquote{margin:6px 0;padding:0 0 0 8px;border-left:2px
 
 
 <section class="boards" aria-label="Scoreboards">
- <div class="board w" id="bw"><h2>Team Williams<small>tickets on them · cost carried</small></h2>
+ <div class="board w" id="bw"><h2>Team Williams <small>tickets on them · cost carried</small></h2>
   <div class="big" id="wPts">0</div><div class="unit">points</div>
   <div class="line">🎟 <b id="wN">0</b> <span id="wNw">tickets</span></div>
   <div class="line">£ <b id="wG">0</b> <span class="unit">borne</span></div>
   <div class="ledge"></div><div class="chalkbit"></div></div>
- <div class="board r" id="br"><h2>Team Institutions<small>tickets on them · cost carried</small></h2>
+ <div class="board r" id="br"><h2>Team Institutions <small>tickets on them · cost carried</small></h2>
   <div class="big" id="rPts">0</div><div class="unit">points</div>
   <div class="line">🎟 <b id="rN">0</b> <span id="rNw">tickets</span></div>
   <div class="line">£ <b id="rG">0</b> <span class="unit">borne</span></div>
@@ -228,20 +230,21 @@ section[data-verbatim] blockquote{margin:6px 0;padding:0 0 0 8px;border-left:2px
 <section id="tab-ledger" class="hide">
  <p class="sum">The ten loss heads of the analyst build-up, at mid. Every cost is two entries: debit the side that carries it, credit the event that caused it. Flip the switch and each one posts across to the parties it is claimed from.</p>
  <div id="llist"></div>
- <div class="tot"><span>Carried by Team Williams</span><span id="totW">£0</span></div>
- <div class="tot"><span>Carried by Team Institutions</span><span id="totR">£0</span></div>
+ <div class="tot"><span>Carried by Team Williams</span><span id="totW">—</span></div>
+ <div class="tot"><span>Carried by Team Institutions</span><span id="totR">—</span></div>
  <p class="rng" id="rng"></p>
  <details><summary>Who picks up the bill if the case reopens</summary><div id="appo"></div></details>
  <details><summary>The double entries (debits and credits)</summary><div id="journal"></div></details>
 
  <details open id="now"><summary>Current costs and dates, 2025 to today (police)</summary>
- <p class="sum">South Wales Police, as of 27 October 2026: 2 replies after the 20-working-day date (FOI 719/26, FOI 1040/26); internal review 1188/26 answered on its due date with a password-protected attachment, password not supplied; FOI 1264/26 due 9 November 2026 and a subject access request due 29 October 2026 are not yet due. Time is valued at £24 an hour (Civil Procedure Rules, Practice Direction 46, paragraph 3.4); rows marked “to confirm” carry no value until the hours are on file. A dated record, not an invoice.</p>
+ <p class="sum">South Wales Police, as of 29 November 2026: the recorded replies to FOI 719/26 and FOI 1040/26 arrived after their respective 20-working-day dates. Internal review 1188/26: the 26 October response was supplied as a password-protected attachment; its password/access outcome is not recorded here. FOI 1264/26 had a stated response date of 9 November 2026; its subsequent outcome is not recorded in the source material shown here. The subject access request SAR 1293/26 is no longer described as awaiting its 29 October date: a response and an unlocked 9-page copy are catalogued as EV-0802 and EV-0835 (4 November 2026). Those catalogue references concern SAR 1293/26, not the separate internal review 1188/26; no contents are reproduced here. Time is valued at £24 an hour (Civil Procedure Rules, Practice Direction 46, paragraph 3.4); rows marked “to confirm” carry no value until the hours are on file. A dated record, not an invoice.</p>
  <div>
 <div style="border-top:1px solid rgba(127,127,127,.3);padding:.6em 0"><div><b>2026-10-21 · South Wales Police</b></div><div>FOI 1040/26: reply 29 Sep 2026, due 18 Sep 2026; internal review asked</div><div style="opacity:.8;font-size:.92em">time: internal review request · hours to confirm · dated correspondence record</div></div>
 <div style="border-top:1px solid rgba(127,127,127,.3);padding:.6em 0"><div><b>date to confirm · South Wales Police</b></div><div>FOI 719/26: reply 16 Jul 2026, due 3 Jul 2026; internal review 1188/26 asked</div><div style="opacity:.8;font-size:.92em">time: internal review request · hours to confirm · dated correspondence record</div></div>
 <div style="border-top:1px solid rgba(127,127,127,.3);padding:.6em 0"><div><b>2026-10-26 · South Wales Police</b></div><div>Internal review 1188/26: response arrived as a password-protected attachment; password not supplied</div><div style="opacity:.8;font-size:.92em">time: obtaining an accessible copy · hours to confirm · dated correspondence record</div></div>
+<div style="border-top:1px solid rgba(127,127,127,.3);padding:.6em 0"><div><b>2026-11-04 · South Wales Police</b></div><div>SAR 1293/26: response and unlocked 9-page copy catalogued as EV-0802 and EV-0835; no personal-data contents reproduced</div><div style="opacity:.8;font-size:.92em">catalogue references only · no additional hours or cost asserted</div></div>
 </div>
- <p class="sum">All bodies: <a href="/accounts/#now">current costs of delay</a> · <a href="/whattheydontsay/">What They Don’t Say</a>. Download: <a href="current-costs.csv" download>police current costs (CSV)</a>. Updated 27 October 2026.</p>
+ <p class="sum">All bodies: <a href="/accounts/#now">current costs of delay</a> · <a href="/whattheydontsay/">What They Don’t Say</a>. Download: <a href="current-costs.csv" download>police current costs (CSV)</a>. Updated 29 November 2026.</p>
  </details>
 </section>
 
@@ -251,7 +254,7 @@ section[data-verbatim] blockquote{margin:6px 0;padding:0 0 0 8px;border-left:2px
  <h3 style="font:700 20px 'Cabin Sketch';margin:14px 0 4px">Multipliers</h3><div id="mults"></div>
  <h3 style="font:700 20px 'Cabin Sketch';margin:14px 0 4px">How the switch works</h3>
  <p class="sum">Orders against the family that rest on the title question are quashed and their points re-issued to the party that obtained them. The original ticket stays: it was admitted. Contingent costs post across to Team Institutions, each head to the parties it is claimed from, in the shares of the negotiation schedule. Lines with no £ on the record yet stay where they are until a figure is found.</p>
- <p class="sum">Sources: <a href="https://greathousefarmwiki.wordpress.com/start-here/">the Legal Wiki</a> · data: <a href="data/tickets.json">tickets.json</a> · <a href="data/ledger.json">ledger.json</a></p>
+ <p class="sum">Sources: <a href="https://greathousefarmwiki.wordpress.com/start-here/">the Legal Wiki</a> · data: <a href="data/tickets.json">tickets.json</a> · <a href="data/ledger.json">ledger.json</a> · <a href="data/damages.json">damages.json</a></p>
 </section>
 
 <footer>© the Williams-Buckler family of Tŷ Mawr · <a href="https://bucklerfamily.estate/licence/">Licence</a></footer>
