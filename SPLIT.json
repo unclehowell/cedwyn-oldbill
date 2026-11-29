@@ -5,7 +5,7 @@
     "branch": "main"
   },
   "deployment": {
-    "repository": "unclehowell/cedwyn",
+    "repository": "unclehowell/bucklerfamily-estate",
     "workflow": ".github/workflows/build.yml",
     "branch": "site",
     "path": "/oldbill/",
