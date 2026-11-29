@@ -11,8 +11,6 @@
 - Refreshed the South Wales Police status note to 29 November 2026. It records only the EV-0802 / EV-0835 catalogue references for SAR 1293/26, preserves the separate unresolved-access status of internal review 1188/26, and does not infer the outcome of FOI 1264/26 after its stated deadline.
 - No damages values, ticket allocations, ledger entries, or legal conclusions were changed. Uncosted time remains “to confirm”.
 
-# Changelog
-
 ## [3.0.2] - 2026-10-25
 
 ### Changed
