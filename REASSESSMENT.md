@@ -7,7 +7,7 @@
 
 ## Central question
 
-The current enquiry is whether separate parcels and title histories were compressed into a single “whole farm” description, and whether a tenancy instrument whose surviving plan appears to show Parcel B was later used as evidence for land beyond that parcel.
+The current enquiry is whether separate parcels and title histories were compressed into a single “whole farm” description, and whether a tenancy instrument whose surviving plan appears to show Parcel B was later used as evidence for land beyond that parcel. DBDT/123/7 is a tenancy agreement, not a conveyance of the freehold. Even if authentic and confined to B, it may evidence the scope of the tenancy; it does not establish what WGR acquired in 1938 or what WGR conveyed in 1969.
 
 This is a serious question to investigate, but the available material does not yet establish knowing dishonesty or a miscarriage of justice. The missing instruments and plans are critical. The 1987 Court of Appeal judgment itself recites that the December 1969 sale from Western Ground Rents to BP Pension Trust included the farmhouse and garden. That is material counter-evidence to a simple theory that the 1969 purchase was limited to Parcel B.
 
@@ -50,6 +50,8 @@ Mary's 1974 defence pleaded ownership by limitation, but the action was never fi
 
 The ITV Wales report attributes to BP the statement that it bought the freehold in 1969. The 1987 judgment independently recites a December 1969 WGR-to-BP Pension Trust sale which included the farmhouse and garden. The original conveyance and plan are needed to determine exactly what was included, what rights were transferred and what root title was relied on.
 
+The 1939 tenancy and the 1938 reversionary conveyance answer different questions: the first concerns what was let to John Williams; the second concerns what WGR acquired. A B-only tenancy plan does not, by itself, show that WGR lacked a separate root of title to A2.
+
 The proper comparison is:
 
 - the 1938 WGR reversionary conveyance and plan;
@@ -87,7 +89,7 @@ Keep the 16 recorded house-sale transactions as separate facts; gross sale proce
 ## Evidence order
 
 1. Complete 1938 conveyance to WGR, including schedule and plan.
-2. Complete DBDT/123/7, including page 1, execution details and plan.
+2. Complete DBDT/123/7, including page 1, execution details, provenance, physical sequence and plan; compare signatures, rent records, plan source and the later use made of it.
 3. 1969 WGR-to-BP Pension Trust deed and plan.
 4. 1971 abstract actually lodged with WA231076 / seen for WA240304.
 5. 23 May 1975 conveyance and its plan.
