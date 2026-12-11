@@ -246,7 +246,7 @@ option "name_liabilities" "Liable"
   causation: ""
   basis: "Litigant-in-person time at £24 an hour (CPR 46.5) × 270 / 540 / 1,080 hours (page 5298 line 8a), plus £211.93 of receipted cash. The costs of the 1955, 1962, 1974 and 1986–88 proceedings: £ not on the record yet."
   source1: "Damages, Losses & Costs Quantification (wiki page 5298) | https://greathousefarmwiki.wordpress.com/project-management/damages/"
-  source2: "The Counting House — public accounts | https://accounts.bucklerfamily.estate/"
+  source2: "The Counting House — public accounts | https://bucklerfamily.estate/accounts/"
   Borne:Team-Williams:Cost   13172.00 GBP
   Caused:Cost   -13172.00 GBP
 
