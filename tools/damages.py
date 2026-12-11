@@ -31,7 +31,7 @@ S = dict(
   ppg=src('Planning Practice Guidance: Viability, para 018 (developer return 15–20% of GDV)', 'https://www.gov.uk/guidance/viability'),
   ramzan=src('Ramzan v Brookwide Ltd [2011] EWCA Civ 985 (exemplary £60,000)', 'https://www.bailii.org/ew/cases/EWCA/Civ/2011/985.html'),
   thompson=src('Thompson v Commissioner of Police [1998] QB 498 (aggravated and exemplary bands)', 'https://www.bailii.org/ew/cases/EWCA/Civ/1997/3083.html'),
-  counting=src('The Counting House — public accounts', 'https://accounts.bucklerfamily.estate/'),
+  counting=src('The Counting House — public accounts', 'https://bucklerfamily.estate/accounts/'),
   brief=src('Ty Mawr Restitutionary Brief v3 (Feb 2026, superseded), IV.A'),
   takhar=src('Takhar v Gracefield Developments Ltd [2019] UKSC 13', 'https://www.bailii.org/uk/cases/UKSC/2019/13.html'),
 )
