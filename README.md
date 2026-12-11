@@ -2,6 +2,8 @@
 
 The Old Bill app presents a draft damages schedule, ticket desk and double-entry cost ledger for Great House Farm (Tŷ Mawr). It is a research and legal-review working document, not a court assessment or a finding of liability.
 
+**Canonical public address:** https://bucklerfamily.estate/oldbill/ . Do not use or publish an Old Bill subdomain.
+
 ## Source and deployment
 
 This repository's `main` branch is the authoritative source for the app. The central `bucklerfamily.estate` split-repository registry assigns it to `/oldbill/` with `public/` as the published root. The active central `unclehowell/bucklerfamily-estate` build assembles this app from its dedicated repository `main` branch; a change merged here does not, by itself, publish the site.
