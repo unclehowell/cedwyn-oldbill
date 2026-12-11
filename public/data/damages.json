@@ -2163,7 +2163,7 @@
    },
    {
     "date": "1982-11-30",
-    "event": "First-registration application WA231076 received for BP Properties. The 1987 judgment says BP had been registered proprietor of the whole farm since November 1982.",
+    "event": "First-registration application WA231076 received for BP Properties. The 1987 judgment records BP had been registered proprietor of the whole farm since November 1982.",
     "status": "registration application and judicial recital; compare WA231076 register, filed plan and schedule with the judgment wording and the later WA240304 entry"
    },
    {
@@ -2195,12 +2195,12 @@
    },
    {
     "issue": "Overriding interests",
-    "correction": "The 1925 Act, section 70, included rights acquired or in process of being acquired under the Limitation Acts and certain rights of persons in actual occupation. Assess the actual occupation and notice evidence at each registration date.",
+    "correction": "The 1925 Act, section 70, included rights acquired or in process of being acquired under the Limitation Acts and rights of persons in actual occupation unless an enquiry was made and those rights were not disclosed. Assess the actual occupation and notice evidence at each registration date.",
     "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/section/70/made"
    },
    {
     "issue": "1971 amendments",
-    "correction": "The Land Registration and Land Charges Act 1971 amended the 1925 Act indemnity regime, including provisions on indemnity payments, judicial determination of entitlement and exclusion where an applicant or predecessor caused or contributed to loss by fraud or lack of proper care. It did not itself convey land.",
+    "correction": "The Land Registration and Land Charges Act 1971 amended the 1925 Act indemnity regime, including provisions on indemnity payments, judicial determination of entitlement and exclusion where an applicant or predecessor caused or contributed to loss by dishonest conduct or lack of proper care. It did not itself convey land.",
     "source": "https://www.legislation.gov.uk/ukpga/1971/54/body/enacted"
    },
    {
@@ -2318,7 +2318,7 @@
    "miscarriage_of_justice": "A potential miscarriage-of-justice issue depends on proving that material evidence or a material distinction was unavailable, misrepresented or not considered, and that it materially affected the result. The current evidence supports testing that question, not treating the outcome as already established.",
    "itv_statement": "The ITV report attributes to BP that it bought the freehold in 1969. Compare the exact broadcast statement with the 1969 deed, the 1971 abstract and the 1975 conveyance before describing it as false.",
    "appeal_scope": "The 1987 appeal concerned the farmhouse and garden. The rest of the farm possession order was not challenged. The judgment also recited that BP had been registered proprietor of the whole farm since November 1982. Reconcile that statement with WA231076, WA240304 and the 2 February 1987 amalgamation application before drawing conclusions about what the Court knew or what it decided.",
-   "conditional_overriding_interest": "The judgment discusses the legal consequence if Mary had acquired title by adverse possession: that title would have been an overriding interest against the registered proprietor and her estate could seek rectification. This was conditional, not a finding that she had acquired title. Keep the possible pre-existing title, register mistake/rectification, statutory indemnity and fraud-based challenge to the 1987 judgment as distinct legal routes."
+   "conditional_overriding_interest": "The judgment discusses the legal consequence if Mary had acquired title by adverse possession: that title would have been an overriding interest against the registered proprietor and her estate could seek rectification. This was conditional; the judgment did not decide that she had acquired title. Keep the possible pre-existing title, register mistake/rectification, statutory indemnity and challenge to the 1987 judgment based on material deliberate dishonesty as distinct legal routes."
   },
   "registration_reconciliation": {
    "judgment": "Paragraph 2 of BP Properties Ltd v Buckler [1987] EWCA Civ 2 records that BP Properties had been registered proprietor of the farm since November 1982 following first registration.",
