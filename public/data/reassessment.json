@@ -3,7 +3,13 @@
   "as_at": "2026-12-11",
   "status": "evidence-first reassessment; previous numerical model superseded",
   "headline": "No present aggregate value is supportable from the evidence currently assembled. The former gains and losses totals are retained only as a dated historical calculation.",
-  "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. The surviving 1939 plan appears to relate to the eastern Parcel B only. That raises a material question about any later use of the 1939 tenancy as evidence for wider land. It does not, by itself, disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden.",
+  "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. DBDT/123/7 is a tenancy agreement, not a conveyance of the freehold. Its surviving plan appears to relate to eastern Parcel B only. Even if authentic and confined to B, it may evidence the scope of that tenancy; it does not by itself establish what WGR acquired in 1938 or what WGR transferred in 1969. It raises a material question about any later use of the tenancy as evidence for wider land, but it does not disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden.",
+  "instrument_distinctions": [
+    {"instrument":"1938 WGR reversionary conveyance","can_show":"The land, reversion and rights actually conveyed to WGR, as defined by its schedule and plan.","cannot_show":"It cannot be replaced by the later 1939 tenancy agreement or inferred from the later 1969 recital alone."},
+    {"instrument":"18 May 1939 DBDT/123/7 tenancy agreement","can_show":"The tenancy terms and, once the complete executed document is recovered, the parcel extent let to John Williams.","cannot_show":"It is not a freehold conveyance and does not by itself prove WGR's root title or the extent of the 1969 transfer."},
+    {"instrument":"December 1969 WGR to BP Pension Trust transfer","can_show":"The property and rights actually transferred, as defined by the original deed and plan.","cannot_show":"The Court of Appeal's recital and ITV caption are not substitutes for the missing deed and plan."},
+    {"instrument":"23 May 1975 BP Pension Trust to BP Properties conveyance","can_show":"The property conveyed to BP Properties and its relationship to the 1969 root, as shown by the deed and plan.","cannot_show":"It cannot cure a missing or defective earlier root title merely by repeating a recital."}
+  ],
   "parcels": [
     {
       "id": "A2",
