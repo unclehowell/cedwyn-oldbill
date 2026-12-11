@@ -2114,7 +2114,7 @@
    },
    {
     "date": "1955-07-04",
-    "event": "The 1987 judgment says enforcement took all parts except the farmhouse and garden.",
+    "event": "The 1987 judgment records enforcement took all parts except the farmhouse and garden.",
     "status": "judicial recital; map the warrant, enforcement and parcels separately"
    },
    {
@@ -2124,7 +2124,7 @@
    },
    {
     "date": "1969-12",
-    "event": "The 1987 judgment states WGR sold Great House Farm, including the farmhouse and garden, to BP Pension Trust.",
+    "event": "The 1987 judgment records WGR sold Great House Farm, including the farmhouse and garden, to BP Pension Trust.",
     "status": "important counter-evidence to a B-only purchase theory; original deed and plan are missing from the registration file schedule"
    },
    {
@@ -2284,7 +2284,7 @@
    ]
   },
   "editorial_status": {
-   "fraud_or_dishonesty": "A possible knowing use or misdescription of a Parcel-B-only tenancy document is a question to investigate. The missing deed chain and the 1987 judgment's recital of a 1969 transfer including the farmhouse and garden are material counter-evidence. No conclusion of dishonesty is presently encoded.",
+   "dishonesty_issue": "A possible knowing use or misdescription of a Parcel-B-only tenancy document is a question to investigate. The missing deed chain and the 1987 judgment's recital of a 1969 transfer including the farmhouse and garden are material counter-evidence. No conclusion of dishonesty is presently encoded.",
    "miscarriage_of_justice": "A potential miscarriage-of-justice issue depends on proving that material evidence or a material distinction was unavailable, misrepresented or not considered, and that it materially affected the result. The current evidence supports testing that question, not treating the outcome as already established.",
    "itv_statement": "The ITV report attributes to BP that it bought the freehold in 1969. Compare the exact broadcast statement with the 1969 deed, the 1971 abstract and the 1975 conveyance before describing it as false.",
    "appeal_scope": "The 1987 appeal concerned the farmhouse and garden. The rest of the farm possession order was not challenged. Ask why “whole farm” was used in the historical narrative and title chain, but do not imply the Court decided a parcel-by-parcel challenge that was not before it."
