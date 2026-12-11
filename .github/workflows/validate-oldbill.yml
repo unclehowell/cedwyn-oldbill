@@ -1,0 +1,42 @@
+name: Validate Old Bill reassessment
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ledger dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Compile source
+        run: python -m py_compile tools/damages.py tools/build.py tools/to_beancount.py tools/export.py tools/sync_central.py
+
+      - name: Regenerate historical ledger
+        run: python tools/to_beancount.py
+
+      - name: Validate historical ledger syntax
+        run: bean-check ledger/main.beancount
+
+      - name: Build public app and data
+        run: python tools/build.py
+
+      - name: Validate evidence-first reassessment
+        run: python tests/validate_reassessment.py
