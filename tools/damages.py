@@ -267,6 +267,12 @@ REASSESSMENT = {
   "status": "evidence-first reassessment; previous numerical model superseded",
   "headline": "No present aggregate value is supportable from the evidence currently assembled. The former gains and losses totals are retained only as a dated historical calculation.",
   "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. DBDT/123/7 is a tenancy agreement, not a conveyance of the freehold. Its surviving plan appears to relate to eastern Parcel B only. Even if authentic and confined to B, it may evidence the scope of that tenancy; it does not by itself establish what WGR acquired in 1938 or what WGR transferred in 1969. It raises a material question about any later use of the tenancy as evidence for wider land, but it does not disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden.",
+  "instrument_distinctions": [
+    {"instrument":"1938 WGR reversionary conveyance","can_show":"The land, reversion and rights actually conveyed to WGR, as defined by its schedule and plan.","cannot_show":"It cannot be replaced by the later 1939 tenancy agreement or inferred from the later 1969 recital alone."},
+    {"instrument":"18 May 1939 DBDT/123/7 tenancy agreement","can_show":"The tenancy terms and, once the complete executed document is recovered, the parcel extent let to John Williams.","cannot_show":"It is not a freehold conveyance and does not by itself prove WGR's root title or the extent of the 1969 transfer."},
+    {"instrument":"December 1969 WGR to BP Pension Trust transfer","can_show":"The property and rights actually transferred, as defined by the original deed and plan.","cannot_show":"The Court of Appeal's recital and ITV caption are not substitutes for the missing deed and plan."},
+    {"instrument":"23 May 1975 BP Pension Trust to BP Properties conveyance","can_show":"The property conveyed to BP Properties and its relationship to the 1969 root, as shown by the deed and plan.","cannot_show":"It cannot cure a missing or defective earlier root title merely by repeating a recital."}
+  ],
   "parcels": [
     {"id":"A2","name":"Manor farmhouse and garden","status":"separate historic registration / main 1987 appeal subject","working_question":"What exact land was in the 1969 WGR-to-BP Pension Trust conveyance, the 1975 BP Pension Trust-to-BP Properties conveyance, and title WA240304? Compare the deeds and plans with the 1928 conveyance and occupation evidence.","known_links":["WA240304","1975 conveyance dated 23 May 1975","1962 possession proceedings"],"value_status":"unvalued pending title-plan overlay and independent valuation"},
     {"id":"A1","name":"Northern woodland / wider northern ground","status":"distinct parcel hypothesis; different title chain identified","working_question":"Does the 1961 conveyance / WA735527 chain match the land taken in 1955, and what is its boundary relative to A2 and B?","known_links":["WA735527","1961 deed / 1949 transaction lead"],"value_status":"unvalued"},
@@ -301,6 +307,8 @@ REASSESSMENT = {
     "Does the missing first page of DBDT/123/7 identify only Parcel B, and who executed or authenticated the surviving plan?",
     "What exact land, acreage, parcels and rights were conveyed to WGR in 1938?",
     "What is the complete 1969 WGR-to-BP Pension Trust deed and plan, and does it include A2, A1, A3, B and/or C?",
+    "Was DBDT/123/7 produced, quoted or relied on as a tenancy record, as root-title evidence, or for another purpose by BP, HMLR or any court; where exactly does that appear?",
+    "Do the 1939 agreement's provenance, execution, paper, plan, signatures, rent records and archival history support its authenticity and the accuracy of its stated extent?",
     "What did the 1971 abstract actually say, and what root instruments and plans did it rely on?",
     "Does the 23 May 1975 conveyance and its plan match the 1969 deed, particularly for the farmhouse and garden?",
     "Why does the 1955 order use “whole of the farm” when the underlying tenancy, possession, occupation and parcel histories may not have had the same extent?",
@@ -309,7 +317,7 @@ REASSESSMENT = {
   ],
   "evidence_priorities": [
     {"priority":1,"item":"Complete 1938 conveyance to Western Ground Rents, including schedule and plan","why":"Tests what WGR actually acquired, separately from what John Williams occupied under the 1939 tenancy."},
-    {"priority":2,"item":"Complete DBDT/123/7 including page 1, execution and plan","why":"Tests whether the agreement was confined to Parcel B and whether the document relied on later was complete and correctly described."},
+    {"priority":2,"item":"Complete DBDT/123/7 including page 1, execution, provenance and plan","why":"Tests authenticity, execution, the tenancy extent and whether the complete document was accurately represented when later relied on; it is not itself a freehold conveyance."},
     {"priority":3,"item":"1969 WGR-to-BP Pension Trust deed and plan","why":"Tests the ITV statement and the Court of Appeal's recital that the farmhouse and garden were included."},
     {"priority":4,"item":"1971 abstract of title lodged with WA231076 / seen for WA240304","why":"Shows the actual root chain asserted at first registration; HMLR has reported it but does not hold the copy."},
     {"priority":5,"item":"23 May 1975 conveyance and its plan","why":"Tests transfer from BP Pension Trust to BP Properties and the claimed link to the 1969 title."},
@@ -343,7 +351,7 @@ REASSESSMENT = {
     ]
   },
   "editorial_status": {
-    "dishonesty_issue": "A possible knowing use or misdescription of a Parcel-B-only tenancy document is a question to investigate. The missing deed chain and the 1987 judgment's recital of a 1969 transfer including the farmhouse and garden are material counter-evidence. No conclusion of dishonesty is presently encoded.",
+    "dishonesty_issue": "A possible knowing use or misdescription of a Parcel-B-only tenancy document is a question to investigate. The 1939 agreement is tenancy evidence, not a freehold conveyance. The missing deed chain and the 1987 judgment's recital of a 1969 transfer including the farmhouse and garden are material counter-evidence. No conclusion of dishonesty is presently encoded.",
     "miscarriage_of_justice": "A potential miscarriage-of-justice issue depends on proving that material evidence or a material distinction was unavailable, misrepresented or not considered, and that it materially affected the result. The current evidence supports testing that question, not treating the outcome as already established.",
     "itv_statement": "The ITV report attributes to BP that it bought the freehold in 1969. Compare the exact broadcast statement with the 1969 deed, the 1971 abstract and the 1975 conveyance before describing it as false.",
     "appeal_scope": "The 1987 appeal concerned the farmhouse and garden. The rest of the farm possession order was not challenged. Ask why “whole farm” was used in the historical narrative and title chain, but do not imply the Court decided a parcel-by-parcel challenge that was not before it."
