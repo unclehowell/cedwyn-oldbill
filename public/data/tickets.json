@@ -223,14 +223,18 @@
    "desk": "orders",
    "issued_to": "William Buckler (Team Williams)",
    "reissue_to": "BP Properties Ltd",
-   "what": "Court of Appeal dismisses the appeal: BP Properties Ltd v Buckler [1987] EWCA Civ 2.",
-   "detail": "The appeal on possession, limitation and the 1974 letters was dismissed. The order for possession stood.",
+   "what": "Court of Appeal dismisses the appeal in BP Properties Ltd v Buckler [1987] EWCA Civ 2; the appeal was expressly limited to the farmhouse and garden.",
+   "detail": "The rest of the 1955 possession order was not challenged on this appeal. The judgment addresses the 1962 farmhouse-and-garden proceedings and the 1974 letters; it should not be read as a parcel-by-parcel adjudication of the separate eastern fields, woodland and green title histories.",
    "base": 150000,
    "reversible": true,
    "sources": [
     {
      "title": "EV-0080 — Court of Appeal judgment",
      "url": "https://greathousefarmwiki.wordpress.com/evidence/ev-0080-bp-properties-v-buckler-judgment/"
+    },
+    {
+     "title": "BP Properties Ltd v Buckler [1987] EWCA Civ 2",
+     "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html"
     }
    ],
    "team": "williams",
@@ -339,13 +343,17 @@
    "date_label": "4 Jul 1955",
    "desk": "property",
    "issued_to": "Western Ground Rents Ltd",
-   "what": "Enforcing the 1955 order, it took the Parcel A woodland north of the house and the south-east ground (later village green VG41) along with Parcel B.",
-   "detail": "The family’s established case: the “whole farm” wording blurred the 1877/1928 division between Parcel A and Parcel B, and Parcel A land went with the Parcel B taking.",
+   "what": "The 1987 judgment records that enforcement took all parts except the farmhouse and garden; the precise match with A1, A3, B and provisional C remains to be mapped.",
+   "detail": "The current parcel overlay hypothesis is that woodland and south-east ground were taken with Parcel B. Test that against the original order, warrant, enforcement record and contemporary plan; the judgment recital alone does not establish modern parcel boundaries.",
    "base": 100000,
    "sources": [
     {
      "title": "The 1955 Possession Order",
      "url": "https://greathousefarmwiki.wordpress.com/1955-possession-order/"
+    },
+    {
+     "title": "EV-0080 — BP Properties Ltd v Buckler [1987] EWCA Civ 2",
+     "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html"
     }
    ],
    "team": "regime",
@@ -362,13 +370,21 @@
    "date_label": "31 Dec 1969",
    "desk": "fair",
    "issued_to": "BP Pension Trust Ltd (1969 purchase)",
-   "what": "The 1969 deed from Western Ground Rents is missing from the Land Registry files.",
-   "detail": "The deed is not on the first-registration schedule. The missing 1969 root deed and the 1971 abstract are a gap in the chain of title.",
+   "what": "The 1987 judgment records that WGR sold Great House Farm, including the farmhouse and garden, to BP Pension Trust in December 1969; the deed and plan remain missing from the registration file schedule.",
+   "detail": "ITV Wales later attributed to BP the statement that it bought the freehold in 1969. The judgment recital supports a transfer said to include A2, while the missing instrument prevents checking the exact extent, rights and root title. Compare it with the 1938 conveyance, 1939 Parcel-B agreement, 1971 abstract and 1975 deed before drawing conclusions.",
    "base": 2000,
    "sources": [
     {
      "title": "BP Properties Ltd and BP Pension Trust — Forensic Assessment",
      "url": "https://greathousefarmwiki.wordpress.com/scrutiny-and-accountability/government-public-authority-involvement/bp-properties-bp-pension-trust-forensic-institutional-review/"
+    },
+    {
+     "title": "EV-0083 — ITV Wales report, Great House Farm",
+     "url": "https://greathousefarmwiki.wordpress.com/evidence-library/ghf-e113-itv-wales-report-great-house-farm-1988/"
+    },
+    {
+     "title": "EV-0080 — BP Properties Ltd v Buckler [1987] EWCA Civ 2",
+     "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html"
     }
    ],
    "team": "regime",
@@ -459,8 +475,8 @@
    "date_label": "2 Feb 1987",
    "desk": "fair",
    "issued_to": "HM Land Registry",
-   "what": "The two titles were amalgamated on an application of 2 Feb 1987, while the appeal was still running.",
-   "detail": "Open questions on the record: what was amalgamated, on which plans, and whether the court or the parties were told while the appeal was pending.",
+   "what": "An application to amalgamate the two titles is dated 2 Feb 1987, while the appeal was still running; the effective registration date and the extent shown on the lodged plans remain to be established.",
+   "detail": "Do not treat the application date as proof that amalgamation was completed that day. Obtain the application, lodged plans, HMLR decision, effective date and any notice to the parties or court.",
    "base": 2000,
    "sources": [
     {
@@ -1054,34 +1070,34 @@
    "williams": {
     "points": 570000,
     "tickets": 7,
-    "gbp": 4538472.0
+    "gbp": 4538472
    },
    "regime": {
     "points": 2589670,
     "tickets": 30,
-    "gbp": 0.0
+    "gbp": 0
    }
   },
   "reopened": {
    "williams": {
     "points": 20000,
     "tickets": 1,
-    "gbp": 0.0
+    "gbp": 0
    },
    "regime": {
     "points": 3139670,
     "tickets": 36,
-    "gbp": 4538472.0
+    "gbp": 4538472
    }
   },
   "books": {
    "now": [
-    4538472.0,
-    4538472.0
+    4538472,
+    4538472
    ],
    "reopened": [
-    9076944.0,
-    9076944.0
+    9076944,
+    9076944
    ]
   },
   "counts": {
