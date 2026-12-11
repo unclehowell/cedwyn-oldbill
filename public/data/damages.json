@@ -2185,7 +2185,7 @@
   "legal_frame": [
    {
     "issue": "1971 legislation",
-    "correction": "The relevant statute is the Land Registration and Land Charges Act 1971 (1971 c.54). Its relevant provisions amended the Land Registration Act 1925 indemnity regime; they did not themselves transfer ownership of this land.",
+    "correction": "The Land Registration and Land Charges Act 1971 amended the Land Registration Act 1925 indemnity scheme: section 1 changed the source of indemnity payments, section 2 allowed court determination of indemnity entitlement and amount, and section 3 revised an exclusion where an applicant or predecessor had caused or substantially contributed to loss through dishonest conduct or lack of proper care. It did not transfer land.",
     "source": "https://www.legislation.gov.uk/ukpga/1971/54/body/enacted"
    },
    {
@@ -2194,13 +2194,8 @@
     "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/contents"
    },
    {
-    "issue": "1971 amendments",
-    "correction": "The Land Registration and Land Charges Act 1971 amended the 1925 Act indemnity regime, including provisions on indemnity payments, judicial determination of entitlement and exclusion where an applicant or predecessor caused or contributed to loss by dishonest conduct or lack of proper care. It did not itself convey land.",
-    "source": "https://www.legislation.gov.uk/ukpga/1971/54/body/enacted"
-   },
-   {
     "issue": "1925 Act section 70 and the 1987 judgment",
-    "correction": "The 1987 judgment discussed the possible effect of an interest acquired by adverse possession: if Mary had acquired such an interest, it could have overridden registration and supported a claim for rectification. The Court did not decide that she had acquired title; this remained conditional on proof of the underlying facts.",
+    "correction": "Section 70(1)(f) included rights acquired or in course of being acquired under the Limitation Acts; section 70(1)(g) included rights of persons in actual occupation or receiving rents and profits, unless an enquiry was made and the rights were not disclosed. The 1987 judgment discussed the possible effect if Mary had acquired title by adverse possession: such a right could have overridden registration and supported rectification. The Court did not decide that she had acquired title; this remained conditional on proof of the underlying facts.",
     "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/section/70/made"
    },
    {
