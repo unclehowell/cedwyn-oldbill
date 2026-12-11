@@ -8,7 +8,7 @@ the page from), so a new source cited there is picked up on the next run with no
 6 hours. — Sion's Tab agent"""
 import json, re, sys, time, datetime, pathlib, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-API = 'https://cedwyn.bucklerfamily.estate/api/catalogue/'
+API = 'https://bucklerfamily.estate/api/catalogue/'
 FIELDS = ('id', 'kind', 'title', 'date_display', 'date_sort', 'status', 'page')
 NEEDS = ['public/data/tickets.json', 'public/data/ledger.json', 'public/data/damages.json']   # the files whose record IDs this webapp shows
 OUT = ROOT / 'public' / 'data' / 'central.json'   # served beside the other data files at /oldbill/data/central.json
