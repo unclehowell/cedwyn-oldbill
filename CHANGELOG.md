@@ -10,6 +10,11 @@
 - Corrected the statutory references: the Land Registration and Land Charges Act 1971 amended the 1925 indemnity regime; WA231076 / WA240304 were first-registration applications under the Land Registration Act 1925; 1983 is not the title of a Land Registration Act 1983.
 - Marked the 22 October 2026 gains, losses, interest, costs, party percentages and ledger as a superseded historical model. No current aggregate or party allocation is calculated.
 - Added `public/data/reassessment.json` and aligned the embedded page data and ticket descriptions with the revised parcel chronology.
+- Corrected the current parcel model to A1, A2, B and provisional C; removed the unsupported A3 label.
+- Added the judgment's November 1982 whole-farm registration recital as a separate reconciliation issue against WA231076, WA240304 and the 2 February 1987 amalgamation application.
+- Added the conditional section 70 point: the judgment discussed the possible overriding effect if Mary had already acquired title, but did not decide that she had.
+- Replaced the stale damages export with an export of the evidence-first reassessment.
+- Routed the catalogue sync through the apex `/api/catalogue/` path and removed Old Bill subdomain references from active app files.
 
 ### Evidence caution
 - The 1939 plan's apparent Parcel B extent does not alone disprove a separate 1938 reversionary title over A2.
