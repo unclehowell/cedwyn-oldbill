@@ -124,7 +124,7 @@ def gains():
       v=tri(apps * 80, apps * 150, apps * 300), estimate=True,
       method=f'Applications on the record × a typical fee per application in 2026 £ (£80 / £150 / £300): 2 first registrations (1982, 1983), the 1987 amalgamation, the 1993 transfer, 32 sales in Price Paid and 4 new-build sales not in it = {apps}. HMLR\u2019s larger exposure is its statutory indemnity (in the table below), not its fees.',
       inputs=[('Applications', str(apps)), ('Fee per application, 2026 £', '£80 / £150 / £300 (estimate)')],
-      facts=[('HMLR registered BP\u2019s titles WA231076 (30 Nov 1982) and WA240304 (23 Feb 1983) and amalgamated them on 2 Feb 1987.', S['d5475']),
+      facts=[('The file chronology identifies WA231076 (30 Nov 1982), WA240304 (23 Feb 1983) and an amalgamation application dated 2 Feb 1987; the effective date and exact extent remain to be established.', S['d5475']),
              ('Price Paid lists 32 sales on Church View Close.', S['ppd'])],
       sources=[S['d5475'], S['ppd']]))
     # Vale
