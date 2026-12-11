@@ -67,14 +67,14 @@ The broadcast caption alone cannot prove the 1969 instrument's extent. Nor does 
 
 ## Statutory references
 
-- The relevant 1971 statute is the **Land Registration and Land Charges Act 1971** (1971 c.54). It amended the Land Registration Act 1925 indemnity regime, including the rules on payment of indemnity, judicial determination of entitlement and statutory exclusions where an applicant or predecessor caused or contributed to loss through dishonest conduct or lack of proper care. It did not itself convey the land.
+- The **Land Registration and Land Charges Act 1971** (1971 c.54) amended the Land Registration Act 1925 indemnity scheme: section 1 changed the source of indemnity payments; section 2 enabled court determination of entitlement and amount; and section 3 revised the exclusion where an applicant or predecessor had caused or substantially contributed to loss through dishonest conduct or lack of proper care. It did not convey land.
 - WA231076 and WA240304 were 1982–83 first-registration applications under the **Land Registration Act 1925**. “1983” is an application year, not the title of a Land Registration Act 1983.
-- Section 70 of the 1925 Act included rights acquired or in course of being acquired under the Limitation Acts and rights of persons in actual occupation, unless an enquiry was made and those rights were not disclosed. The position needs to be tested against the actual facts and notice at each registration date.
+- Section 70(1)(f) of the 1925 Act included rights acquired or in course of being acquired under the Limitation Acts. Section 70(1)(g) included rights of persons in actual occupation or receiving rents and profits, unless an enquiry was made and the rights were not disclosed. Each person's actual occupation, rights and any enquiry must be tested at the relevant registration date.
 - The 2 February 1987 entry is presently an application date. Do not present it as the date on which the amalgamation necessarily took legal effect. The judgment's November 1982 whole-farm registration recital must be tested against the contemporaneous historical registers and filed plans.
 
 ## Legal routes must remain separate
 
-The 1987 judgment discusses the consequence if Mary had already acquired title by adverse possession: such a right would have been an overriding interest and her estate could seek rectification. That passage is conditional; the judgment did not decide that Mary had acquired title. Keep (1) the underlying title and parcel-boundary question, (2) register alteration / rectification and statutory indemnity, (3) any challenge to the 1987 judgment based on material deliberate dishonesty and its operative effect, and (4) separate compensation, mesne-profits or account-of-profits questions analytically distinct. Evidence supporting one route does not automatically prove another.
+The 1987 judgment discusses the possible effect if Mary had acquired title by adverse possession: such a right could have overridden registration and supported rectification. That passage is conditional; the judgment did not decide that Mary had acquired title. Keep (1) the underlying title and parcel-boundary question, (2) register alteration / rectification and statutory indemnity, (3) any challenge to the 1987 judgment based on material deliberate dishonesty and its operative effect, and (4) separate compensation, mesne-profits or account-of-profits questions analytically distinct. Evidence supporting one route does not automatically prove another.
 
 ## Quantification reset
 
