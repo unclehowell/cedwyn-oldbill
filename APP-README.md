@@ -1,4 +1,6 @@
-# oldbill.bucklerfamily.estate — Who gained, who lost (draft damages schedule) and the Tŷ Mawr Ticket Desk
+# Old Bill — Who gained, who lost (draft damages schedule) and the Tŷ Mawr Ticket Desk
+
+Canonical public address: https://bucklerfamily.estate/oldbill/ . Do not use an Old Bill subdomain.
 
 v3.0.1 (24 Oct 2026): the page leads with a draft damages schedule built the way a loss analyst would build it.
 
