@@ -2035,7 +2035,7 @@
   "as_at": "2026-12-11",
   "status": "evidence-first reassessment; previous numerical model superseded",
   "headline": "No present aggregate value is supportable from the evidence currently assembled. The former gains and losses totals are retained only as a dated historical calculation.",
-  "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. DBDT/123/7 is a tenancy agreement, not a conveyance of the freehold. Its surviving plan appears to relate to eastern Parcel B only. Even if authentic and confined to B, it may evidence the scope of that tenancy; it does not by itself establish what WGR acquired in 1938 or what WGR transferred in 1969. It raises a material question about any later use of the tenancy as evidence for wider land, but it does not disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden.",
+  "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. DBDT/123/7 is a tenancy agreement, not a conveyance of the freehold. Its surviving plan appears to relate to eastern Parcel B only. Even if authentic and confined to B, it may evidence the scope of that tenancy; it does not by itself establish what WGR acquired in 1938 or what WGR transferred in 1969. It raises a material question about any later use of the tenancy as evidence for wider land, but it does not disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden. The parcel model now uses A1 (northern woodland / wider northern A claim), A2 (farmhouse and garden), B (eastern fields) and provisional C (south-east / southern green ground later associated with VG41). A3 is not treated as a settled parcel.",
   "instrument_distinctions": [
    {
     "instrument": "1938 WGR reversionary conveyance",
@@ -2083,17 +2083,6 @@
     "value_status": "unvalued"
    },
    {
-    "id": "A3",
-    "name": "South-east ground / VG41 green",
-    "status": "separate registration / public-green hypothesis",
-    "working_question": "What land was vested or registered as VG41, under which instrument, and how does it relate to the 1955 enforcement plan?",
-    "known_links": [
-     "VG41",
-     "1970 registration / 1958–59 transaction lead"
-    ],
-    "value_status": "unvalued"
-   },
-   {
     "id": "B",
     "name": "Eastern fields",
     "status": "1939 agreement plan appears to depict this parcel only",
@@ -2106,10 +2095,13 @@
    },
    {
     "id": "C",
-    "name": "Southern ground",
-    "status": "provisional parcel label",
-    "working_question": "Do not treat C as a fixed parcel until all historic deeds, plans, occupation and modern mapping are overlaid.",
-    "known_links": [],
+    "name": "South-east / southern green ground (provisional; later associated with VG41)",
+    "status": "provisional parcel label; exact boundary, vesting and relationship to Parcel A remain unresolved",
+    "working_question": "Map the ground later identified as VG41 against the 1955 enforcement plan, 1958–59 transaction lead, 1970 registration record and surrounding Parcel A / B boundaries. Do not treat it as a settled separate freehold parcel until instruments and plans establish that.",
+    "known_links": [
+     "VG41",
+     "1970 registration / 1958–59 transaction lead"
+    ],
     "value_status": "unvalued"
    }
   ],
@@ -2137,7 +2129,7 @@
    {
     "date": "1955-07-04",
     "event": "The 1987 judgment records enforcement took all parts except the farmhouse and garden.",
-    "status": "judicial recital; map the warrant, enforcement and parcels separately"
+    "status": "judicial recital; map the warrant, enforcement and parcels separately. Do not assume the judgment wording itself proves the modern A1 / B / provisional C boundaries"
    },
    {
     "date": "1962-12-11",
@@ -2171,18 +2163,18 @@
    },
    {
     "date": "1982-11-30",
-    "event": "First-registration application WA231076 received for BP Properties.",
-    "status": "registration application; check its root deed, abstract, plan and notice record"
+    "event": "First-registration application WA231076 received for BP Properties. The 1987 judgment says BP had been registered proprietor of the whole farm since November 1982.",
+    "status": "registration application and judicial recital; compare WA231076 register, filed plan and schedule with the judgment wording and the later WA240304 entry"
    },
    {
     "date": "1983-02-23",
-    "event": "Separate first-registration application WA240304 received for the farmhouse and garden.",
-    "status": "registration application; check its root deed, abstract, plan and notice record"
+    "event": "A separate first-registration application WA240304 was received for the farmhouse and garden.",
+    "status": "registration application; its relationship to WA231076 and the judgment’s November 1982 whole-farm registration recital remains unresolved. Obtain both registers, filed plans, application forms and the 1971 abstract."
    },
    {
     "date": "1987-02-02",
-    "event": "An application to amalgamate the two titles is dated 2 February 1987.",
-    "status": "application date established in the working record; actual effective registration date and plans remain to be proved"
+    "event": "An application to amalgamate WA231076 and WA240304 is dated 2 February 1987, before the Court of Appeal judgment of 31 July 1987.",
+    "status": "application date only; obtain the application, filed plans, decision, effective registration date, notices and any reference to it in the pending appeal"
    },
    {
     "date": "1987-07-31",
@@ -2207,6 +2199,16 @@
     "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/section/70/made"
    },
    {
+    "issue": "1971 amendments",
+    "correction": "The Land Registration and Land Charges Act 1971 amended the 1925 Act indemnity regime, including provisions on indemnity payments, judicial determination of entitlement and exclusion where an applicant or predecessor caused or contributed to loss by fraud or lack of proper care. It did not itself convey land.",
+    "source": "https://www.legislation.gov.uk/ukpga/1971/54/body/enacted"
+   },
+   {
+    "issue": "1925 Act section 70",
+    "correction": "The original section 70 treated rights acquired or in course of being acquired under the Limitation Acts and rights of persons in actual occupation (subject to the statutory enquiry exception) as overriding interests. The 1987 judgment's discussion of Mary's possible overriding interest was conditional: it did not find that she had acquired title.",
+    "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/section/70/made"
+   },
+   {
     "issue": "1987 judgment scope",
     "correction": "The appeal was expressly limited to the farmhouse and garden. The rest of the 1955 possession order was not challenged on that appeal. The judgment's “whole farm” recitals do not amount to a parcel-by-parcel adjudication of every earlier instrument or later registration.",
     "source": "https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html"
@@ -2222,7 +2224,11 @@
    "Does the 23 May 1975 conveyance and its plan match the 1969 deed, particularly for the farmhouse and garden?",
    "Why does the 1955 order use “whole of the farm” when the underlying tenancy, possession, occupation and parcel histories may not have had the same extent?",
    "What did the 2 February 1987 amalgamation application actually request, what plans were lodged, when was it completed, and were the parties or Court of Appeal informed?",
-   "What did the Court of Appeal have before it about the separate 1939 agreement, the 1938 reversion, the 1962 proceedings, Mary's untried 1974 defence, the 1969/1975 deeds and the title registrations?"
+   "What did the Court of Appeal have before it about the separate 1939 agreement, the 1938 reversion, the 1962 proceedings, Mary's untried 1974 defence, the 1969/1975 deeds and the title registrations?",
+   "Why does paragraph 2 of the 1987 judgment say BP was registered proprietor of the whole farm since November 1982 when the current registration chronology also identifies WA240304 as a separate 1983 farmhouse-and-garden application?",
+   "Did WA231076 already include A2, did WA240304 cover separate or overlapping land, and what exact parcels did each title register and filed plan show?",
+   "Did the Court of Appeal recognise that, if Mary had already acquired title by adverse possession, the interest would have overridden registration under section 70; what finding did it actually make about whether that title had been acquired?",
+   "What evidence did the 1986 High Court and 1987 Court of Appeal have about the distinct boundaries of the eastern fields, A1 woodland, A2 farmhouse/garden and provisional C green?"
   ],
   "evidence_priorities": [
    {
@@ -2252,8 +2258,8 @@
    },
    {
     "priority": 6,
-    "item": "Complete WA231076 and WA240304 registration files, notices, objections and title plans",
-    "why": "Tests the stated title extent, root documents, overriding-interest treatment and opportunity to object."
+    "item": "Historical registers and complete WA231076 / WA240304 files, notices, objections and filed plans",
+    "why": "Reconciles the judgment’s statement that BP was registered proprietor of the whole farm from November 1982 with the separate 1983 farmhouse-and-garden application; tests extent, root documents, overriding-interest treatment and notice."
    },
    {
     "priority": 7,
@@ -2311,7 +2317,19 @@
    "dishonesty_issue": "A possible knowing use or misdescription of a Parcel-B-only tenancy document is a question to investigate. The 1939 agreement is tenancy evidence, not a freehold conveyance. The missing deed chain and the 1987 judgment's recital of a 1969 transfer including the farmhouse and garden are material counter-evidence. No conclusion of dishonesty is presently encoded.",
    "miscarriage_of_justice": "A potential miscarriage-of-justice issue depends on proving that material evidence or a material distinction was unavailable, misrepresented or not considered, and that it materially affected the result. The current evidence supports testing that question, not treating the outcome as already established.",
    "itv_statement": "The ITV report attributes to BP that it bought the freehold in 1969. Compare the exact broadcast statement with the 1969 deed, the 1971 abstract and the 1975 conveyance before describing it as false.",
-   "appeal_scope": "The 1987 appeal concerned the farmhouse and garden. The rest of the farm possession order was not challenged. Ask why “whole farm” was used in the historical narrative and title chain, but do not imply the Court decided a parcel-by-parcel challenge that was not before it."
+   "appeal_scope": "The 1987 appeal concerned the farmhouse and garden. The rest of the farm possession order was not challenged. The judgment also recited that BP had been registered proprietor of the whole farm since November 1982. Reconcile that statement with WA231076, WA240304 and the 2 February 1987 amalgamation application before drawing conclusions about what the Court knew or what it decided.",
+   "conditional_overriding_interest": "The judgment discusses the legal consequence if Mary had acquired title by adverse possession: that title would have been an overriding interest against the registered proprietor and her estate could seek rectification. This was conditional, not a finding that she had acquired title. Keep the possible pre-existing title, register mistake/rectification, statutory indemnity and fraud-based challenge to the 1987 judgment as distinct legal routes."
+  },
+  "registration_reconciliation": {
+   "judgment": "Paragraph 2 of BP Properties Ltd v Buckler [1987] EWCA Civ 2 records that BP Properties had been registered proprietor of the farm since November 1982 following first registration.",
+   "registration_records": "The current file chronology separately identifies WA231076 (received 30 November 1982) and WA240304 (received 23 February 1983, farmhouse and garden), plus an application dated 2 February 1987 to amalgamate the titles.",
+   "status": "Apparent chronology/extent issue requiring reconciliation. It is not yet established whether WA231076 already included A2, whether WA240304 was a separate or overlapping registration, whether the registers were altered, or when the amalgamation took effect.",
+   "tests": [
+    "Obtain official historical registers and filed plans for WA231076 and WA240304 at each relevant date.",
+    "Identify the land and root conveyance in each first-registration application, including the 1971 abstract.",
+    "Compare the register entries in force on the dates of the 1986 High Court hearing, the 2 February 1987 amalgamation application and the 31 July 1987 appeal.",
+    "Check whether the amalgamation application and any decision were disclosed to the parties and included in the Court of Appeal bundle."
+   ]
   }
  }
 }
