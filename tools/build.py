@@ -97,7 +97,7 @@ R = [
        detail='The current parcel overlay hypothesis is that woodland and south-east ground were taken with Parcel B. Test that against the original order, warrant, enforcement record and contemporary plan; the judgment recital alone does not establish modern parcel boundaries.',
        base=100000, sources=[src('The 1955 Possession Order', WIKI + '/1955-possession-order/')]),
   dict(date='1969-12-31', date_label='31 Dec 1969', desk='fair', issued_to='BP Pension Trust Ltd (1969 purchase)',
-       what='The 1987 judgment states that WGR sold Great House Farm, including the farmhouse and garden, to BP Pension Trust in December 1969; the deed and plan remain missing from the registration file schedule.',
+       what='The 1987 judgment records that WGR sold Great House Farm, including the farmhouse and garden, to BP Pension Trust in December 1969; the deed and plan remain missing from the registration file schedule.',
        detail='ITV Wales later attributed to BP the statement that it bought the freehold in 1969. The judgment recital supports a transfer said to include A2, while the missing instrument prevents checking the exact extent, rights and root title. Compare it with the 1938 conveyance, 1939 Parcel-B agreement, 1971 abstract and 1975 deed before drawing conclusions.',
        base=2000, sources=[src('BP Properties Ltd and BP Pension Trust — Forensic Assessment', WIKI + '/scrutiny-and-accountability/government-public-authority-involvement/bp-properties-bp-pension-trust-forensic-institutional-review/')]),
   dict(date='1974-07-03', date_label='3 Jul 1974', desk='court', issued_to='Cardiff County Court (1974 action)',
