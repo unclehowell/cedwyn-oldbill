@@ -1,8 +1,8 @@
-# Old Bill — Who gained, who lost (draft damages schedule) and the Tŷ Mawr Ticket Desk
+# Old Bill — Great House Farm title and parcel review
 
 Canonical public address: https://bucklerfamily.estate/oldbill/ . Do not use an Old Bill subdomain.
 
-v3.0.1 (24 Oct 2026): the page leads with a draft damages schedule built the way a loss analyst would build it.
+v3.1.0 (11 Dec 2026): the evidence-first parcel and title reassessment is the primary view. The former financial model is archived and marked superseded.
 
 1. **The double comb** (hero, plain SVG drawn by the page's JS from `data/damages.json`): the upper comb's teeth point up, one per
    party that gained (height = £ mid, whiskers = low/high); the lower comb's teeth point down, one per head of the family's loss.
@@ -64,8 +64,8 @@ gains are for institutions and companies only. Tickets: append to `R` or `ORDERS
 © the Williams-Buckler family of Tŷ Mawr. Licence: https://bucklerfamily.estate/licence/
 
 ## Ledger (Beancount, 23 Oct 2026)
-The ledger section renders from `ledger/main.beancount`: plain-text Beancount, the same engine and conventions as
-accounts.bucklerfamily.estate (GBP; renamed roots `Borne` / `Caused` / `Liable` so it never mixes with cash; one transaction per
+The historic ledger section renders from `ledger/main.beancount`: plain-text Beancount using the same ledger engine as
+`bucklerfamily.estate/accounts/` (GBP; renamed roots `Borne` / `Caused` / `Liable` so it never mixes with cash; one transaction per
 loss head with its basis, low/high, allocation and sources as metadata; reopen postings as separate `#reopen` transactions
 linked `^L-xxx`). `tools/build.py` loads it with Beancount and takes the books totals from bean-query; a copy is served at
 `/ledger/main.beancount`. After a figure change in `tools/damages.py`:
@@ -79,7 +79,7 @@ central catalogue for the record IDs cited in public/data/tickets.json, ledger.j
 are cited; 6 are in the central catalogue (EV-0025, EV-0032, EV-0080, EV-0122, EV-0153, EV-0159) and 7 are not yet
 (EV-0244, EV-0245, EV-0274, EV-0276, EV-0288, EV-0290, EV-0293; listed under not_in_central and picked up on the first
 run after they are added there). tools/sync_central.py fills it read-only from
-https://cedwyn.bucklerfamily.estate/api/catalogue/<id>, run by .github/workflows/sync-central.yml every 6 hours (cron
+https://bucklerfamily.estate/api/catalogue/<id>, run by .github/workflows/sync-central.yml every 6 hours (cron
 35 */6) and on demand. It is derived: never edit it by hand, and tools/build.py does not touch it. Served at
 /oldbill/data/central.json; the page itself is unchanged for now (the site's page edit freeze is on).
 
