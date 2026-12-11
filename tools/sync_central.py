@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fill this webapp's own data store, data/central.json, with only the central-catalogue fields the page shows.
-Read-only against the central catalogue (https://cedwyn.bucklerfamily.estate/api/catalogue, read as paged list requests). data/central.json is a
+Read-only against the central catalogue (https://bucklerfamily.estate/api/catalogue, read as paged list requests). data/central.json is a
 derived cache: never edit it by hand; the central catalogue stays the single source of truth. The file is rewritten only
 when a record it holds changed, and a run that can read fewer than half of the records leaves it as it was.
 Old Bill: the record IDs come from public/data/tickets.json, ledger.json and damages.json (the files tools/build.py writes
