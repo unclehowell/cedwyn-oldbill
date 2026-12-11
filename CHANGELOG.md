@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.1.0] - 2026-12-11
+
+### Rebased
+- Made the evidence-first parcel/title reassessment the primary view.
+- Distinguished the Parcel-B-only 1939 tenancy plan from the separate 1938 reversionary conveyance, 1969 WGR-to-BP Pension Trust transfer, 1975 conveyance and 1982–83 first registrations.
+- Recorded the Court of Appeal's recital that the 1969 transfer included the farmhouse and garden as material counter-evidence that must be tested against the missing deed and plan.
+- Clarified that the 1987 appeal was expressly limited to the farmhouse and garden; the rest of the possession order was not challenged on that appeal.
+- Corrected the statutory references: the Land Registration and Land Charges Act 1971 amended the 1925 indemnity regime; WA231076 / WA240304 were first-registration applications under the Land Registration Act 1925; 1983 is not the title of a Land Registration Act 1983.
+- Marked the 22 October 2026 gains, losses, interest, costs, party percentages and ledger as a superseded historical model. No current aggregate or party allocation is calculated.
+- Added `public/data/reassessment.json` and aligned the embedded page data and ticket descriptions with the revised parcel chronology.
+
+### Evidence caution
+- The 1939 plan's apparent Parcel B extent does not alone disprove a separate 1938 reversionary title over A2.
+- The ITV Wales report is an attributed statement, not a substitute for the 1969 deed.
+- The 1969 deed, 1971 abstract, 1975 conveyance, title plans, 1987 amalgamation instruments and original appeal bundle remain priority evidence.
+- No conclusion of dishonesty, liability or miscarriage of justice is stated as established.
+
 ## [3.0.3] - 2026-11-29
 
 ### Fixed
