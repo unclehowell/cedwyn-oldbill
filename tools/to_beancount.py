@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Write the superseded historical ledger/main.beancount from the 22 Oct 2026 loss-head model in damages.py (+ the £0 order lines in build.py).
-Same engine and conventions as accounts.bucklerfamily.estate: plain-text Beancount, GBP, renamed roots so it can never be mixed
+Same engine and conventions as bucklerfamily.estate/accounts/: plain-text Beancount, GBP, renamed roots so it can never be mixed
 with cash (Borne = carried by Team Williams, Caused = the balancing memo, Liable = Team Regime if the case is reopened).
 Reopen postings are separate transactions tagged #reopen and linked to their head (^L-xxx); build.py leaves them out of the
 'now' books and adds them for the 'reopened' books.
