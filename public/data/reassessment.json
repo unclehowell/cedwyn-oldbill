@@ -3,7 +3,7 @@
   "as_at": "2026-12-11",
   "status": "evidence-first reassessment; previous numerical model superseded",
   "headline": "No present aggregate value is supportable from the evidence currently assembled. The former gains and losses totals are retained only as a dated historical calculation.",
-  "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. DBDT/123/7 is a tenancy agreement, not a conveyance of the freehold. Its surviving plan appears to relate to eastern Parcel B only. Even if authentic and confined to B, it may evidence the scope of that tenancy; it does not by itself establish what WGR acquired in 1938 or what WGR transferred in 1969. It raises a material question about any later use of the tenancy as evidence for wider land, but it does not disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden. The parcel model now uses A1 (northern woodland / wider northern A claim), A2 (farmhouse and garden), B (eastern fields) and provisional C (south-east / southern green ground later associated with VG41). A3 is not treated as a settled parcel.",
+  "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. DBDT/123/7 is a tenancy agreement, not a conveyance of the freehold. Its surviving plan appears to relate to eastern Parcel B only. Even if authentic and confined to B, it may evidence the scope of that tenancy; it does not by itself establish what WGR acquired in 1938 or what WGR transferred in 1969. It raises a material question about any later use of the tenancy as evidence for wider land, but it does not disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden. The parcel model now uses A1 (northern woodland / wider northern A claim), A2 (farmhouse and garden), B (eastern fields) and provisional C (south-east / southern green ground later associated with VG41).",
   "instrument_distinctions": [
     {
       "instrument": "1938 WGR reversionary conveyance",
@@ -81,7 +81,7 @@
     },
     {
       "date": "1938",
-      "event": "The reversion of the tenancy is said in the 1987 judgment to have been conveyed to Western Ground Rents.",
+      "event": "The 1987 judgment records a conveyance of the reversion to Western Ground Rents.",
       "status": "judicial recital; original conveyance and plan not yet matched to each parcel"
     },
     {
@@ -131,7 +131,7 @@
     },
     {
       "date": "1982-11-30",
-      "event": "First-registration application WA231076 received for BP Properties. The 1987 judgment records BP had been registered proprietor of the whole farm since November 1982.",
+      "event": "First-registration application WA231076 received for BP Properties. The 1987 judgment records BP as registered proprietor of the whole farm since November 1982.",
       "status": "registration application and judicial recital; compare WA231076 register, filed plan and schedule with the judgment wording and the later WA240304 entry"
     },
     {
@@ -162,18 +162,13 @@
       "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/contents"
     },
     {
-      "issue": "Overriding interests",
-      "correction": "The 1925 Act, section 70, included rights acquired or in process of being acquired under the Limitation Acts and rights of persons in actual occupation unless an enquiry was made and those rights were not disclosed. Assess the actual occupation and notice evidence at each registration date.",
-      "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/section/70/made"
-    },
-    {
       "issue": "1971 amendments",
       "correction": "The Land Registration and Land Charges Act 1971 amended the 1925 Act indemnity regime, including provisions on indemnity payments, judicial determination of entitlement and exclusion where an applicant or predecessor caused or contributed to loss by dishonest conduct or lack of proper care. It did not itself convey land.",
       "source": "https://www.legislation.gov.uk/ukpga/1971/54/body/enacted"
     },
     {
-      "issue": "1925 Act section 70",
-      "correction": "The original section 70 treated rights acquired or in course of being acquired under the Limitation Acts and rights of persons in actual occupation (subject to the statutory enquiry exception) as overriding interests. The 1987 judgment's discussion of Mary's possible overriding interest was conditional: it did not find that she had acquired title.",
+      "issue": "1925 Act section 70 and the 1987 judgment",
+      "correction": "The 1987 judgment discussed the possible effect of an interest acquired by adverse possession: if Mary had acquired such an interest, it could have overridden registration and supported a claim for rectification. The Court did not decide that she had acquired title; this remained conditional on proof of the underlying facts.",
       "source": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/section/70/made"
     },
     {
@@ -185,7 +180,7 @@
   "questions_to_resolve": [
     "Does the missing first page of DBDT/123/7 identify only Parcel B, and who executed or authenticated the surviving plan?",
     "What exact land, acreage, parcels and rights were conveyed to WGR in 1938?",
-    "What is the complete 1969 WGR-to-BP Pension Trust deed and plan, and does it include A2, A1, A3, B and/or C?",
+    "What is the complete 1969 WGR-to-BP Pension Trust deed and plan, and does it include A2, A1, B and/or provisional C?",
     "Do the 1939 agreement's provenance, execution, paper, plan, signatures, rent records and archival history support its authenticity and the accuracy of its stated extent?",
     "Was DBDT/123/7 produced, quoted or relied on as a tenancy record, as root-title evidence, or for another purpose by BP, HMLR or any court; where exactly does that appear?",
     "What did the 1971 abstract actually say, and what root instruments and plans did it rely on?",
@@ -286,7 +281,7 @@
     "miscarriage_of_justice": "A potential miscarriage-of-justice issue depends on proving that material evidence or a material distinction was unavailable, misrepresented or not considered, and that it materially affected the result. The current evidence supports testing that question, not treating the outcome as already established.",
     "itv_statement": "The ITV report attributes to BP that it bought the freehold in 1969. Compare the exact broadcast statement with the 1969 deed, the 1971 abstract and the 1975 conveyance before describing it as false.",
     "appeal_scope": "The 1987 appeal concerned the farmhouse and garden. The rest of the farm possession order was not challenged. The judgment also recited that BP had been registered proprietor of the whole farm since November 1982. Reconcile that statement with WA231076, WA240304 and the 2 February 1987 amalgamation application before drawing conclusions about what the Court knew or what it decided.",
-    "conditional_overriding_interest": "The judgment discusses the legal consequence if Mary had acquired title by adverse possession: that title would have been an overriding interest against the registered proprietor and her estate could seek rectification. This was conditional; the judgment did not decide that she had acquired title. Keep the possible pre-existing title, register mistake/rectification, statutory indemnity and challenge to the 1987 judgment based on material deliberate dishonesty as distinct legal routes."
+    "conditional_overriding_interest": "The judgment discussed the possible effect if Mary had acquired title by adverse possession: such a title could have overridden registration and supported rectification. The Court did not decide she had acquired title. Keep the underlying title question, register alteration/rectification and statutory indemnity, any challenge to the 1987 judgment based on material deliberate dishonesty, and separate compensation or account-of-profits routes distinct."
   },
   "registration_reconciliation": {
     "judgment": "Paragraph 2 of BP Properties Ltd v Buckler [1987] EWCA Civ 2 records that BP Properties had been registered proprietor of the farm since November 1982 following first registration.",
