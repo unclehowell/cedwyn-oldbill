@@ -256,6 +256,100 @@ RECON = [
 ]
 BRIEF_RANGE = {'lo': 180000000, 'mid': 195500000, 'hi': 200000000}
 
+
+# ---------- EVIDENCE-FIRST REASSESSMENT (11 Dec 2026) ----------
+# This replaces the former monetary build-up as the current public analysis.
+# The 22 Oct 2026 model is retained below solely for audit/history; it is not
+# a present valuation, claim total, account of profits, or allocation of liability.
+REASSESSMENT = {
+  "version": "2.0",
+  "as_at": "2026-12-11",
+  "status": "evidence-first reassessment; previous numerical model superseded",
+  "headline": "No present aggregate value is supportable from the evidence currently assembled. The former gains and losses totals are retained only as a dated historical calculation.",
+  "working_proposition": "The current evidence supports a parcel-by-parcel examination of the chain by which rights over the eastern fields, woodland, green and farmhouse/garden were asserted, registered and enforced. The surviving 1939 plan appears to relate to the eastern Parcel B only. That raises a material question about any later use of the 1939 tenancy as evidence for wider land. It does not, by itself, disprove a separate 1938 conveyance of the reversion or establish that the 1969 transfer excluded the farmhouse and garden.",
+  "parcels": [
+    {"id":"A2","name":"Manor farmhouse and garden","status":"separate historic registration / main 1987 appeal subject","working_question":"What exact land was in the 1969 WGR-to-BP Pension Trust conveyance, the 1975 BP Pension Trust-to-BP Properties conveyance, and title WA240304? Compare the deeds and plans with the 1928 conveyance and occupation evidence.","known_links":["WA240304","1975 conveyance dated 23 May 1975","1962 possession proceedings"],"value_status":"unvalued pending title-plan overlay and independent valuation"},
+    {"id":"A1","name":"Northern woodland / wider northern ground","status":"distinct parcel hypothesis; different title chain identified","working_question":"Does the 1961 conveyance / WA735527 chain match the land taken in 1955, and what is its boundary relative to A2 and B?","known_links":["WA735527","1961 deed / 1949 transaction lead"],"value_status":"unvalued"},
+    {"id":"A3","name":"South-east ground / VG41 green","status":"separate registration / public-green hypothesis","working_question":"What land was vested or registered as VG41, under which instrument, and how does it relate to the 1955 enforcement plan?","known_links":["VG41","1970 registration / 1958–59 transaction lead"],"value_status":"unvalued"},
+    {"id":"B","name":"Eastern fields","status":"1939 agreement plan appears to depict this parcel only","working_question":"Obtain the missing first page and full agreement; compare the plan, acreage and boundaries with the 1938 reversionary conveyance and 1955 order.","known_links":["DBDT/123/7 dated 18 May 1939","John Williams / Western Ground Rents"],"value_status":"unvalued"},
+    {"id":"C","name":"Southern ground","status":"provisional parcel label","working_question":"Do not treat C as a fixed parcel until all historic deeds, plans, occupation and modern mapping are overlaid.","known_links":[],"value_status":"unvalued"}
+  ],
+  "chronology": [
+    {"date":"1916-02","event":"Bute estate grants John Williams a yearly agricultural tenancy of the farm, as recited in the 1987 Court of Appeal judgment.","status":"judicial recital; underlying 1916 instrument and plan should be compared"},
+    {"date":"1938","event":"The reversion of the tenancy is said in the 1987 judgment to have been conveyed to Western Ground Rents.","status":"judicial recital; original conveyance and plan not yet matched to each parcel"},
+    {"date":"1939-05-18","event":"DBDT/123/7 records a WGR–John Williams tenancy agreement; the surviving plan appears to show eastern Parcel B only.","status":"partly read record; first page and full executed instrument remain outstanding"},
+    {"date":"1955-02-02","event":"Order 14 possession order for “the whole of the farm” obtained against Frederick Buckler alone.","status":"judicially recited; establish exact order wording, schedule and plan"},
+    {"date":"1955-07-04","event":"The 1987 judgment says enforcement took all parts except the farmhouse and garden.","status":"judicial recital; map the warrant, enforcement and parcels separately"},
+    {"date":"1962-12-11","event":"Separate possession proceedings and order concerning the farmhouse, buildings and garden.","status":"judicially recited; compare court file, order and plan"},
+    {"date":"1969-12","event":"The 1987 judgment states WGR sold Great House Farm, including the farmhouse and garden, to BP Pension Trust.","status":"important counter-evidence to a B-only purchase theory; original deed and plan are missing from the registration file schedule"},
+    {"date":"1971","event":"A 1971 abstract of title is said by HMLR to have been lodged with WA231076 and a copy seen for WA240304.","status":"HMLR correspondence describes the abstract; the abstract itself is not held"},
+    {"date":"1974-07","event":"Mary's defence in the part-heard proceedings pleaded ownership by limitation; the action was never finally heard.","status":"pleadings and Court of Appeal recital; determine what the court was told and what remained live"},
+    {"date":"1974-10-31","event":"Warrants were withdrawn and licence letters sent by BP Pension Trust and BP Properties; the Court of Appeal later treated the letters as making possession permissive.","status":"judicially analysed; letters were not a signed conveyance of title"},
+    {"date":"1975-05-23","event":"BP Pension Trust conveyed the farmhouse and garden to BP Properties, according to the 1987 judgment and registration schedule.","status":"deed and plan should be examined against 1969 deed and WA240304"},
+    {"date":"1982-11-30","event":"First-registration application WA231076 received for BP Properties.","status":"registration application; check its root deed, abstract, plan and notice record"},
+    {"date":"1983-02-23","event":"Separate first-registration application WA240304 received for the farmhouse and garden.","status":"registration application; check its root deed, abstract, plan and notice record"},
+    {"date":"1987-02-02","event":"An application to amalgamate the two titles is dated 2 February 1987.","status":"application date established in the working record; actual effective registration date and plans remain to be proved"},
+    {"date":"1987-07-31","event":"Court of Appeal dismisses the appeal in BP Properties Ltd v Buckler [1987] EWCA Civ 2.","status":"appeal expressly confined to the farmhouse and garden; possession of the rest of the farm was not challenged"}
+  ],
+  "legal_frame": [
+    {"issue":"1971 legislation","correction":"The relevant statute is the Land Registration and Land Charges Act 1971 (1971 c.54). Its relevant provisions amended the Land Registration Act 1925 indemnity regime; they did not themselves transfer ownership of this land.","source":"https://www.legislation.gov.uk/ukpga/1971/54/body/enacted"},
+    {"issue":"1982–83 first registration","correction":"The applications in 1982 and 1983 were made under the Land Registration Act 1925. “1983” is the date of an application, not the title of a Land Registration Act 1983.","source":"https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/contents"},
+    {"issue":"Overriding interests","correction":"The 1925 Act, section 70, included rights acquired or in process of being acquired under the Limitation Acts and certain rights of persons in actual occupation. Assess the actual occupation and notice evidence at each registration date.","source":"https://www.legislation.gov.uk/ukpga/Geo5/15-16/21/section/70"},
+    {"issue":"1987 judgment scope","correction":"The appeal was expressly limited to the farmhouse and garden. The rest of the 1955 possession order was not challenged on that appeal. The judgment's “whole farm” recitals do not amount to a parcel-by-parcel adjudication of every earlier instrument or later registration.","source":"https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html"}
+  ],
+  "questions_to_resolve": [
+    "Does the missing first page of DBDT/123/7 identify only Parcel B, and who executed or authenticated the surviving plan?",
+    "What exact land, acreage, parcels and rights were conveyed to WGR in 1938?",
+    "What is the complete 1969 WGR-to-BP Pension Trust deed and plan, and does it include A2, A1, A3, B and/or C?",
+    "What did the 1971 abstract actually say, and what root instruments and plans did it rely on?",
+    "Does the 23 May 1975 conveyance and its plan match the 1969 deed, particularly for the farmhouse and garden?",
+    "Why does the 1955 order use “whole of the farm” when the underlying tenancy, possession, occupation and parcel histories may not have had the same extent?",
+    "What did the 2 February 1987 amalgamation application actually request, what plans were lodged, when was it completed, and were the parties or Court of Appeal informed?",
+    "What did the Court of Appeal have before it about the separate 1939 agreement, the 1938 reversion, the 1962 proceedings, Mary's untried 1974 defence, the 1969/1975 deeds and the title registrations?"
+  ],
+  "evidence_priorities": [
+    {"priority":1,"item":"Complete 1938 conveyance to Western Ground Rents, including schedule and plan","why":"Tests what WGR actually acquired, separately from what John Williams occupied under the 1939 tenancy."},
+    {"priority":2,"item":"Complete DBDT/123/7 including page 1, execution and plan","why":"Tests whether the agreement was confined to Parcel B and whether the document relied on later was complete and correctly described."},
+    {"priority":3,"item":"1969 WGR-to-BP Pension Trust deed and plan","why":"Tests the ITV statement and the Court of Appeal's recital that the farmhouse and garden were included."},
+    {"priority":4,"item":"1971 abstract of title lodged with WA231076 / seen for WA240304","why":"Shows the actual root chain asserted at first registration; HMLR has reported it but does not hold the copy."},
+    {"priority":5,"item":"23 May 1975 conveyance and its plan","why":"Tests transfer from BP Pension Trust to BP Properties and the claimed link to the 1969 title."},
+    {"priority":6,"item":"Complete WA231076 and WA240304 registration files, notices, objections and title plans","why":"Tests the stated title extent, root documents, overriding-interest treatment and opportunity to object."},
+    {"priority":7,"item":"2 February 1987 amalgamation application, plans, decision and effective date","why":"Tests whether two distinct registrations were merged, on what evidence and with what notice."},
+    {"priority":8,"item":"Original 1986–87 pleadings, trial bundle, appeal notice and Court of Appeal papers","why":"Tests what title issues were pleaded, what evidence was before the court, what was appealed and what was left untouched."},
+    {"priority":9,"item":"Full ITV Wales recording, transcript, date and BP's approved statement","why":"Tests precisely what BP represented about its 1969 acquisition; the broadcast caption alone is not a substitute for the deed."}
+  ],
+  "quantification": {
+    "current_total": null,
+    "status": "No current total calculated",
+    "rule": "Do not aggregate a claim, land value, account of profits or apportionment until the parcel extents, title chain, causation, valuation evidence and legally available remedy have been resolved.",
+    "retained_historical_model": "The previous £6.101m mid gains and £4.538m mid losses are retained in the historical model only. Their assumptions are withdrawn from current use.",
+    "documented_items": [
+      {"item":"16 recorded Church View Close sale transactions","status":"recorded transaction evidence; not automatically land profit"},
+      {"item":"£30,000 contents figure","status":"William's reported approximate 1989 figure; inventory, ownership, condition and valuation remain to be established"},
+      {"item":"£211.93 project cash","status":"recorded project expenditure/cash; not automatically recoverable litigation costs"},
+      {"item":"Time at £24/hour","status":"rate reference only; hours, reasonableness and recoverability require separate evidence"}
+    ],
+    "excluded_from_current_total": [
+      "Estimated BP land profit based on residual GDV percentages",
+      "Assumed WGR gain derived from inflation-adjusting the 1938 auction price",
+      "Developer margin percentages without actual cost and account records",
+      "HMLR application-fee multiplier and Council Tax receipts treated as gains",
+      "House-price index used as a proxy for historical rent",
+      "Assumed five-person psychiatric injury brackets",
+      "Mary's amputation and either death without causation and dependency evidence",
+      "Assumed heritage floor area and rebuild rates",
+      "Arbitrary interest at 8% across historic losses",
+      "Arbitrary party allocation percentages"
+    ]
+  },
+  "editorial_status": {
+    "fraud_or_dishonesty": "A possible knowing use or misdescription of a Parcel-B-only tenancy document is a question to investigate. The missing deed chain and the 1987 judgment's recital of a 1969 transfer including the farmhouse and garden are material counter-evidence. No conclusion of dishonesty is presently encoded.",
+    "miscarriage_of_justice": "A potential miscarriage-of-justice issue depends on proving that material evidence or a material distinction was unavailable, misrepresented or not considered, and that it materially affected the result. The current evidence supports testing that question, not treating the outcome as already established.",
+    "itv_statement": "The ITV report attributes to BP that it bought the freehold in 1969. Compare the exact broadcast statement with the 1969 deed, the 1971 abstract and the 1975 conveyance before describing it as false.",
+    "appeal_scope": "The 1987 appeal concerned the farmhouse and garden. The rest of the farm possession order was not challenged. Ask why “whole farm” was used in the historical narrative and title chain, but do not imply the Court decided a parcel-by-parcel challenge that was not before it."
+  }
+}
+
 def schedule():
     G = gains(); L = losses(G)
     tot = lambda xs, k: sum(i['v'][k] for i in xs)
@@ -281,6 +375,6 @@ def schedule():
     soft = sum(l['v']['mid'] for l in L if l['id'] in ('L-HER', 'L-DIST', 'L-DEATH', 'L-AMP', 'L-AGG'))
     fm = lambda v: ('£%.2fm' % (v / 1e6)).replace('.00m', 'm')
     recon_txt = [t.replace('{g_mid}', fm(totals['gains']['mid'])).replace('{soft_mid}', fm(soft)) for t in RECON]
-    return dict(schema='oldbill-damages/1', reconciliation=recon_txt, parties=by_party, gains=G, losses=L, rows=rows, totals=totals,
+    return dict(schema='oldbill-damages/2', model_status='superseded-historical-model', assessment=REASSESSMENT, reconciliation=recon_txt, parties=by_party, gains=G, losses=L, rows=rows, totals=totals,
                 brief={'heads': brief, 'range': BRIEF_RANGE, 'source': S['brief']}, indices=IDX, bank_mean=BANK_MEAN,
                 interest_rate='8% simple (Judgments Act 1838) mid and high; Bank Rate +1% low', sources=S)
