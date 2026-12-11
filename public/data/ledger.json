@@ -52,7 +52,7 @@
    "group": "heads",
    "head": "The farmhouse and the land (Parcel A, about 10 acres)",
    "account": "Land",
-   "amount": 2809000.0,
+   "amount": 2809000,
    "low": 621000,
    "high": 4096000,
    "estimate": true,
@@ -84,34 +84,34 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Land",
-     "dr": 2809000.0
+     "dr": 2809000
     },
     {
      "account": "Caused:Land",
-     "cr": 2809000.0
+     "cr": 2809000
     }
    ],
    "liable_if_reopened": "BP 60% · HMLR 25% · Developer 10% · Former solicitors 5%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:BP",
-     "dr": 1685400.0
+     "dr": 1685400
     },
     {
      "account": "Liable:Team-Regime:HMLR",
-     "dr": 702250.0
+     "dr": 702250
     },
     {
      "account": "Liable:Team-Regime:DEV",
-     "dr": 280900.0
+     "dr": 280900
     },
     {
      "account": "Liable:Team-Regime:SOL",
-     "dr": 140450.0
+     "dr": 140450
     },
     {
      "account": "Borne:Team-Williams:Land",
-     "cr": 2809000.0
+     "cr": 2809000
     }
    ]
   },
@@ -120,7 +120,7 @@
    "group": "heads",
    "head": "Loss of use and mesne profits, Dec 1988 – Oct 2026",
    "account": "Use",
-   "amount": 340300.0,
+   "amount": 340300,
    "low": 308800,
    "high": 425400,
    "estimate": true,
@@ -143,30 +143,30 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Use",
-     "dr": 340300.0
+     "dr": 340300
     },
     {
      "account": "Caused:Use",
-     "cr": 340300.0
+     "cr": 340300
     }
    ],
    "liable_if_reopened": "BP 70% · HMLR 20% · Developer 10%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:BP",
-     "dr": 238210.0
+     "dr": 238210
     },
     {
      "account": "Liable:Team-Regime:HMLR",
-     "dr": 68060.0
+     "dr": 68060
     },
     {
      "account": "Liable:Team-Regime:DEV",
-     "dr": 34030.0
+     "dr": 34030
     },
     {
      "account": "Borne:Team-Williams:Use",
-     "cr": 340300.0
+     "cr": 340300
     }
    ]
   },
@@ -175,7 +175,7 @@
    "group": "heads",
    "head": "Contents lost with the demolition",
    "account": "Cont",
-   "amount": 30000.0,
+   "amount": 30000,
    "low": 30000,
    "high": 30000,
    "estimate": false,
@@ -201,26 +201,26 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Cont",
-     "dr": 30000.0
+     "dr": 30000
     },
     {
      "account": "Caused:Cont",
-     "cr": 30000.0
+     "cr": 30000
     }
    ],
    "liable_if_reopened": "BP 90% · SWP 10%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:BP",
-     "dr": 27000.0
+     "dr": 27000
     },
     {
      "account": "Liable:Team-Regime:SWP",
-     "dr": 3000.0
+     "dr": 3000
     },
     {
      "account": "Borne:Team-Williams:Cont",
-     "cr": 30000.0
+     "cr": 30000
     }
    ]
   },
@@ -229,7 +229,7 @@
    "group": "heads",
    "head": "Distress and psychiatric injury: William, his partner and three children",
    "account": "Dist",
-   "amount": 135820.0,
+   "amount": 135820,
    "low": 35750,
    "high": 269125,
    "estimate": true,
@@ -262,38 +262,38 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Dist",
-     "dr": 135820.0
+     "dr": 135820
     },
     {
      "account": "Caused:Dist",
-     "cr": 135820.0
+     "cr": 135820
     }
    ],
    "liable_if_reopened": "BP 75% · SWP 10% · HMLR 5% · Vale Council 5% · WG / Cadw 5%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:BP",
-     "dr": 101865.0
+     "dr": 101865
     },
     {
      "account": "Liable:Team-Regime:SWP",
-     "dr": 13582.0
+     "dr": 13582
     },
     {
      "account": "Liable:Team-Regime:HMLR",
-     "dr": 6791.0
+     "dr": 6791
     },
     {
      "account": "Liable:Team-Regime:VALE",
-     "dr": 6791.0
+     "dr": 6791
     },
     {
      "account": "Liable:Team-Regime:WG",
-     "dr": 6791.0
+     "dr": 6791
     },
     {
      "account": "Borne:Team-Williams:Dist",
-     "cr": 135820.0
+     "cr": 135820
     }
    ]
   },
@@ -302,7 +302,7 @@
    "group": "heads",
    "head": "Mary Williams: leg amputation (c.1955)",
    "account": "Amp",
-   "amount": 132220.0,
+   "amount": 132220,
    "low": 0,
    "high": 157390,
    "estimate": true,
@@ -335,22 +335,22 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Amp",
-     "dr": 132220.0
+     "dr": 132220
     },
     {
      "account": "Caused:Amp",
-     "cr": 132220.0
+     "cr": 132220
     }
    ],
    "liable_if_reopened": "Western Ground Rents 100%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:WGR",
-     "dr": 132220.0
+     "dr": 132220
     },
     {
      "account": "Borne:Team-Williams:Amp",
-     "cr": 132220.0
+     "cr": 132220
     }
    ]
   },
@@ -359,7 +359,7 @@
    "group": "heads",
    "head": "Wrongful death: the estates of Mary (d. 1983) and William “Billy” Buckler (d. 1990)",
    "account": "Death",
-   "amount": 24120.0,
+   "amount": 24120,
    "low": 0,
    "high": 383771,
    "estimate": true,
@@ -393,26 +393,26 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Death",
-     "dr": 24120.0
+     "dr": 24120
     },
     {
      "account": "Caused:Death",
-     "cr": 24120.0
+     "cr": 24120
     }
    ],
    "liable_if_reopened": "BP 70% · Western Ground Rents 30%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:BP",
-     "dr": 16884.0
+     "dr": 16884
     },
     {
      "account": "Liable:Team-Regime:WGR",
-     "dr": 7236.0
+     "dr": 7236
     },
     {
      "account": "Borne:Team-Williams:Death",
-     "cr": 24120.0
+     "cr": 24120
     }
    ]
   },
@@ -421,7 +421,7 @@
    "group": "heads",
    "head": "Aggravated and exemplary damages: the 1988 eviction and demolition",
    "account": "Agg",
-   "amount": 167570.0,
+   "amount": 167570,
    "low": 25000,
    "high": 654323,
    "estimate": true,
@@ -451,11 +451,11 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Agg",
-     "dr": 167570.0
+     "dr": 167570
     },
     {
      "account": "Caused:Agg",
-     "cr": 167570.0
+     "cr": 167570
     }
    ],
    "liable_if_reopened": "BP 85% · SWP 15%",
@@ -470,7 +470,7 @@
     },
     {
      "account": "Borne:Team-Williams:Agg",
-     "cr": 167570.0
+     "cr": 167570
     }
    ]
   },
@@ -479,7 +479,7 @@
    "group": "heads",
    "head": "Heritage and archaeological loss: the medieval farmhouse and the 1994 cemetery",
    "account": "Her",
-   "amount": 335958.0,
+   "amount": 335958,
    "low": 0,
    "high": 810958,
    "estimate": true,
@@ -511,18 +511,18 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Her",
-     "dr": 335958.0
+     "dr": 335958
     },
     {
      "account": "Caused:Her",
-     "cr": 335958.0
+     "cr": 335958
     }
    ],
    "liable_if_reopened": "BP 50% · WG / Cadw 25% · Vale Council 15% · Developer 10%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:BP",
-     "dr": 167979.0
+     "dr": 167979
     },
     {
      "account": "Liable:Team-Regime:WG",
@@ -538,7 +538,7 @@
     },
     {
      "account": "Borne:Team-Williams:Her",
-     "cr": 335958.0
+     "cr": 335958
     }
    ]
   },
@@ -547,7 +547,7 @@
    "group": "heads",
    "head": "Costs borne by the family",
    "account": "Cost",
-   "amount": 13172.0,
+   "amount": 13172,
    "low": 6692,
    "high": 26132,
    "estimate": true,
@@ -559,7 +559,7 @@
     },
     {
      "title": "The Counting House — public accounts",
-     "url": "https://accounts.bucklerfamily.estate/"
+     "url": "https://bucklerfamily.estate/accounts/"
     }
    ],
    "status": "contingent",
@@ -573,11 +573,11 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Cost",
-     "dr": 13172.0
+     "dr": 13172
     },
     {
      "account": "Caused:Cost",
-     "cr": 13172.0
+     "cr": 13172
     }
    ],
    "liable_if_reopened": "BP 80% · HMLR 20%",
@@ -592,7 +592,7 @@
     },
     {
      "account": "Borne:Team-Williams:Cost",
-     "cr": 13172.0
+     "cr": 13172
     }
    ]
   },
@@ -601,7 +601,7 @@
    "group": "heads",
    "head": "Interest on the loss of use and the contents",
    "account": "Int",
-   "amount": 550312.0,
+   "amount": 550312,
    "low": 218602,
    "high": 665196,
    "estimate": true,
@@ -624,18 +624,18 @@
    "postings": [
     {
      "account": "Borne:Team-Williams:Int",
-     "dr": 550312.0
+     "dr": 550312
     },
     {
      "account": "Caused:Int",
-     "cr": 550312.0
+     "cr": 550312
     }
    ],
    "liable_if_reopened": "BP 75% · HMLR 15% · Developer 10%",
    "reopen_postings": [
     {
      "account": "Liable:Team-Regime:BP",
-     "dr": 412734.0
+     "dr": 412734
     },
     {
      "account": "Liable:Team-Regime:HMLR",
@@ -647,7 +647,7 @@
     },
     {
      "account": "Borne:Team-Williams:Int",
-     "cr": 550312.0
+     "cr": 550312
     }
    ]
   },
@@ -781,19 +781,20 @@
   }
  ],
  "memo": [],
- "measure": "analyst compensatory build-up, mid",
+ "measure": "historical 22 Oct 2026 analyst build-up, mid; superseded and not a current claim valuation",
  "summary": {
   "books": {
    "now": [
-    4538472.0,
-    4538472.0
+    4538472,
+    4538472
    ],
    "reopened": [
-    9076944.0,
-    9076944.0
+    9076944,
+    9076944
    ]
   },
-  "heads_total": 4538472.0,
-  "priced_total": 4538472.0
- }
+  "heads_total": 4538472,
+  "priced_total": 4538472
+ },
+ "model_status": "superseded-historical-model"
 }

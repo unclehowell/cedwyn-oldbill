@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""oldbill.bucklerfamily.estate — the Tŷ Mawr ticket desk and double-entry cost ledger.
+"""bucklerfamily.estate/oldbill/ — the Tŷ Mawr title and parcel review.
 Builds site/public/{index.html, data/tickets.json, data/ledger.json} from the TICKETS and LEDGER tables below.
 Usage: python3 build.py        (then: TAB_TASK_ID=... python3 publish.py "message — Sion's Tab agent")
 To extend: append a ticket dict to TICKETS or a cost dict to COSTS, every one with a Legal Wiki source URL; rerun.
@@ -69,9 +69,9 @@ ORDERS = [
        detail='Writ served 22 May 1984; hearing 10 Jul 1986; judgment 24 Jul 1986 for BP, possession suspended for six months.',
        base=150000, mult=[], reversible=True, sources=[src('GHF-E140 — High Court hearing and judgment, 1986', WIKI + '/evidence-library/ghf-e140-10-july-1986-high-court-trial-and-judgment/')]),
   dict(id='W-04', date='1987-07-31', date_label='31 Jul 1987', desk='orders', issued_to='William Buckler (Team Williams)', reissue_to='BP Properties Ltd',
-       what='Court of Appeal dismisses the appeal: BP Properties Ltd v Buckler [1987] EWCA Civ 2.',
-       detail='The appeal on possession, limitation and the 1974 letters was dismissed. The order for possession stood.',
-       base=150000, mult=[], reversible=True, sources=[src('EV-0080 — Court of Appeal judgment', WIKI + '/evidence/ev-0080-bp-properties-v-buckler-judgment/')]),
+       what='Court of Appeal dismisses the appeal in BP Properties Ltd v Buckler [1987] EWCA Civ 2; the appeal was expressly limited to the farmhouse and garden.',
+       detail='The rest of the 1955 possession order was not challenged on this appeal. The judgment addresses the 1962 farmhouse-and-garden proceedings and the 1974 letters; it should not be read as a parcel-by-parcel adjudication of the separate eastern fields, woodland and green title histories.',
+       base=150000, mult=[], reversible=True, sources=[src('EV-0080 — Court of Appeal judgment', WIKI + '/evidence/ev-0080-bp-properties-v-buckler-judgment/'), src('BP Properties Ltd v Buckler [1987] EWCA Civ 2', 'https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html')]),
   dict(id='W-05', date='1988-03-03', date_label='3 Mar 1988', desk='orders', issued_to='William Buckler (Team Williams)', reissue_to='BP Properties Ltd',
        what='House of Lords refuses leave to appeal.',
        detail='With leave refused, the 1987 judgment became final and BP moved to evict on 29 Apr 1988.',
@@ -93,13 +93,13 @@ R = [
        detail='Procedural point: a summary Order 14 judgment against one tenant was worded to cover the whole farm, including land occupied by a person who was never joined or heard.',
        base=60000, sources=[src('The 1955 Possession Order', WIKI + '/1955-possession-order/')]),
   dict(date='1955-07-04', date_label='4 Jul 1955', desk='property', issued_to='Western Ground Rents Ltd',
-       what='Enforcing the 1955 order, it took the Parcel A woodland north of the house and the south-east ground (later village green VG41) along with Parcel B.',
-       detail='The family\u2019s established case: the \u201cwhole farm\u201d wording blurred the 1877/1928 division between Parcel A and Parcel B, and Parcel A land went with the Parcel B taking.',
-       base=100000, sources=[src('The 1955 Possession Order', WIKI + '/1955-possession-order/')]),
+       what='The 1987 judgment records that enforcement took all parts except the farmhouse and garden; the modern match with A1, B and provisional C remains to be mapped.',
+       detail='The current parcel overlay hypothesis is that woodland and south-east ground were taken with Parcel B. Test that against the original order, warrant, enforcement record and contemporary plan; the judgment recital alone does not establish modern parcel boundaries.',
+       base=100000, sources=[src('The 1955 Possession Order', WIKI + '/1955-possession-order/'), src('EV-0080 — BP Properties Ltd v Buckler [1987] EWCA Civ 2', 'https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html')]),
   dict(date='1969-12-31', date_label='31 Dec 1969', desk='fair', issued_to='BP Pension Trust Ltd (1969 purchase)',
-       what='The 1969 deed from Western Ground Rents is missing from the Land Registry files.',
-       detail='The deed is not on the first-registration schedule. The missing 1969 root deed and the 1971 abstract are a gap in the chain of title.',
-       base=2000, sources=[src('BP Properties Ltd and BP Pension Trust — Forensic Assessment', WIKI + '/scrutiny-and-accountability/government-public-authority-involvement/bp-properties-bp-pension-trust-forensic-institutional-review/')]),
+       what='The 1987 judgment records that WGR sold Great House Farm, including the farmhouse and garden, to BP Pension Trust in December 1969; the deed and plan remain missing from the registration file schedule.',
+       detail='ITV Wales later attributed to BP the statement that it bought the freehold in 1969. The judgment recital supports a transfer said to include A2, while the missing instrument prevents checking the exact extent, rights and root title. Compare it with the 1938 conveyance, 1939 Parcel-B agreement, 1971 abstract and 1975 deed before drawing conclusions.',
+       base=2000, sources=[src('BP Properties Ltd and BP Pension Trust — Forensic Assessment', WIKI + '/scrutiny-and-accountability/government-public-authority-involvement/bp-properties-bp-pension-trust-forensic-institutional-review/'), src('EV-0083 — ITV Wales report, Great House Farm', WIKI + '/evidence-library/ghf-e113-itv-wales-report-great-house-farm-1988/'), src('EV-0080 — BP Properties Ltd v Buckler [1987] EWCA Civ 2', 'https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html')]),
   dict(date='1974-07-03', date_label='3 Jul 1974', desk='court', issued_to='Cardiff County Court (1974 action)',
        what='The 1974 action was adjourned part heard on 3 Jul 1974 for a formal defence; Mary\u2019s defence then pleaded ownership under the Limitation Act 1939, and the case was never relisted, so her plea was never decided.',
        detail='Procedural point: a defence of ownership was pleaded and left undecided. Nineteen weeks later the licence letters went out instead of the plea being tried.',
@@ -110,11 +110,11 @@ R = [
        base=5000, mult=['pending'], sources=[src('GHF-E136 — 31 October 1974 licence letters', WIKI + '/evidence-library/ghf-e136-31-october-1974-licence-letters-bp-pension-trust-and-bp-properties/')]),
   dict(date='1983-02-23', date_label='30 Nov 1982 – 23 Feb 1983', desk='fair', issued_to='HM Land Registry (1982–83 first registration)',
        what='BP\u2019s first registrations went through while the family lived in the farmhouse; notice reached the family only after Mary died on 26 Mar 1983.',
-       detail='Applications WA231076 (received 30 Nov 1982, Linklaters & Paines for BP Properties) and WA240304 (23 Feb 1983). The procedural question: what notice was served, on whom, and what chance there was to object.',
+       detail='Applications WA231076 (received 30 Nov 1982, Linklaters & Paines for BP Properties) and WA240304 (23 Feb 1983). The 1987 judgment records registration of the whole farm from November 1982; reconcile that recital with the separate farmhouse-and-garden application and the 2 February 1987 amalgamation application.',
        base=5000, sources=[src('1982–83 Registration & Opportunity to Object', WIKI + '/scrutiny-and-accountability/procedural-fairness-notice/1982-83-registration-opportunity-to-object/')]),
   dict(date='1987-02-02', date_label='2 Feb 1987', desk='fair', issued_to='HM Land Registry',
-       what='The two titles were amalgamated on an application of 2 Feb 1987, while the appeal was still running.',
-       detail='Open questions on the record: what was amalgamated, on which plans, and whether the court or the parties were told while the appeal was pending.',
+       what='An application to amalgamate the two titles is dated 2 Feb 1987, while the appeal was still running; the effective registration date and the extent shown on the lodged plans remain to be established.',
+       detail='Do not treat the application date as proof that amalgamation was completed that day. Obtain the application, lodged plans, HMLR decision, effective date and any notice to the parties or court.',
        base=2000, mult=['pending'], sources=[src('1987 HMLR Amalgamation During Appeal', WIKI + '/scrutiny-and-accountability/procedural-fairness-notice/1987-hmlr-amalgamation-during-appeal/')]),
   dict(date='1987-07-31', date_label='31 Jul 1987', desk='court', issued_to='The Court of Appeal (1987)',
        what='Held that 1974 licence letters Mary never accepted made her possession permissive and stopped her limitation clock.',
@@ -231,7 +231,7 @@ APPORTION = [(p['name'], k, p['route']) for k, p in DMG.PARTIES.items()]  # v2: 
 MEMO = []  # v2: the two value-on-the-land lines now sit inside head H-2 (Restitutionary Disgorgement)
 
 
-# ---------- Beancount: the ledger is the source for the ledger section (accounts.bucklerfamily.estate's engine) ----------
+# ---------- Beancount: the ledger is the source for the ledger section (the accounts ledger engine) ----------
 LEDGER = (HERE / 'site' / 'ledger') if (HERE / 'site').exists() else (HERE.parent / 'ledger')
 def _num(s):
     v = float(s); return int(v) if v == int(v) else v
@@ -326,7 +326,7 @@ def build():
           'desks': DESKS, 'tickets': tickets}
     lj = {'schema': 'oldbill-ledger/1', 'generated': now, 'currency': 'GBP', 'engine': 'beancount', 'source': 'ledger/main.beancount',
           'parties': [{'party': n, 'account': 'Liable:Team-Regime:' + a, 'route': r} for n, a, r in APPORTION],
-          'entries': entries, 'memo': MEMO, 'measure': 'analyst compensatory build-up, mid'}
+          'entries': entries, 'memo': MEMO, 'model_status': 'superseded-historical-model', 'measure': 'historical 22 Oct 2026 analyst build-up, mid; superseded and not a current claim valuation'}
     # boards
     def board(reopen):
         W_ = {'points': 0, 'tickets': 0, 'gbp': 0.0}; R_ = {'points': 0, 'tickets': 0, 'gbp': 0.0}
@@ -355,6 +355,7 @@ def build():
     (PUB / 'data' / 'tickets.json').write_text(json.dumps(tj, ensure_ascii=False, indent=1))
     (PUB / 'data' / 'ledger.json').write_text(json.dumps(lj, ensure_ascii=False, indent=1))
     (PUB / 'data' / 'damages.json').write_text(json.dumps(SCHED, ensure_ascii=False, indent=1))
+    (PUB / 'data' / 'reassessment.json').write_text(json.dumps(SCHED['assessment'], ensure_ascii=False, indent=1))
     tpl = (HERE / 'template.html').read_text()
     page = tpl.replace('/*__TICKETS__*/null', json.dumps(tj, ensure_ascii=False)).replace('/*__LEDGER__*/null', json.dumps(lj, ensure_ascii=False)).replace('/*__DAMAGES__*/null', json.dumps(SCHED, ensure_ascii=False))
     (PUB / 'index.html').write_text(page)
