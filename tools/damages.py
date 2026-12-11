@@ -319,7 +319,7 @@ REASSESSMENT = {
     {"priority":9,"item":"Full ITV Wales recording, transcript, date and BP's approved statement","why":"Tests precisely what BP represented about its 1969 acquisition; the broadcast caption alone is not a substitute for the deed."}
   ],
   "quantification": {
-    "current_total": null,
+    "current_total": None,
     "status": "No current total calculated",
     "rule": "Do not aggregate a claim, land value, account of profits or apportionment until the parcel extents, title chain, causation, valuation evidence and legally available remedy have been resolved.",
     "retained_historical_model": "The previous £6.101m mid gains and £4.538m mid losses are retained in the historical model only. Their assumptions are withdrawn from current use.",
