@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""oldbill.bucklerfamily.estate — the Tŷ Mawr ticket desk and double-entry cost ledger.
+"""bucklerfamily.estate/oldbill/ — the Tŷ Mawr title and parcel review.
 Builds site/public/{index.html, data/tickets.json, data/ledger.json} from the TICKETS and LEDGER tables below.
 Usage: python3 build.py        (then: TAB_TASK_ID=... python3 publish.py "message — Sion's Tab agent")
 To extend: append a ticket dict to TICKETS or a cost dict to COSTS, every one with a Legal Wiki source URL; rerun.
@@ -231,7 +231,7 @@ APPORTION = [(p['name'], k, p['route']) for k, p in DMG.PARTIES.items()]  # v2: 
 MEMO = []  # v2: the two value-on-the-land lines now sit inside head H-2 (Restitutionary Disgorgement)
 
 
-# ---------- Beancount: the ledger is the source for the ledger section (accounts.bucklerfamily.estate's engine) ----------
+# ---------- Beancount: the ledger is the source for the ledger section (the accounts ledger engine) ----------
 LEDGER = (HERE / 'site' / 'ledger') if (HERE / 'site').exists() else (HERE.parent / 'ledger')
 def _num(s):
     v = float(s); return int(v) if v == int(v) else v
