@@ -280,7 +280,7 @@ REASSESSMENT = {
     {"id":"C","name":"South-east / southern green ground (provisional; later associated with VG41)","status":"provisional parcel label; exact boundary, vesting and relationship to Parcel A remain unresolved","working_question":"Map the ground later identified as VG41 against the 1955 enforcement plan, 1958–59 transaction lead, 1970 registration record and surrounding Parcel A / B boundaries. Do not treat it as a settled separate freehold parcel until instruments and plans establish that.","known_links":["VG41","1970 registration / 1958–59 transaction lead"],"value_status":"unvalued"}
   ],
   "registration_reconciliation": {
-    "judgment": "Paragraph 2 of BP Properties Ltd v Buckler [1987] EWCA Civ 2 records that BP Properties had been registered proprietor of the farm since November 1982 following first registration.",
+    "judgment": "Paragraph 2 of BP Properties Ltd v Buckler [1987] EWCA Civ 2 records that BP Properties had been registered proprietor of the whole farm since November 1982 following first registration.",
     "registration_records": "The current file chronology separately identifies WA231076 (received 30 November 1982) and WA240304 (received 23 February 1983, farmhouse and garden), plus an application dated 2 February 1987 to amalgamate the titles.",
     "status": "Apparent chronology/extent issue requiring reconciliation. It is not yet established whether WA231076 already included A2, whether WA240304 was a separate or overlapping registration, whether the registers were altered, or when the amalgamation took effect.",
     "tests": [
