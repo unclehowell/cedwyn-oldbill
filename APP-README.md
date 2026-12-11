@@ -1,86 +1,67 @@
 # Old Bill — Great House Farm title and parcel review
 
-Canonical public address: https://bucklerfamily.estate/oldbill/ . Do not use an Old Bill subdomain.
+**Canonical address:** https://bucklerfamily.estate/oldbill/  
+Do not publish or link an Old Bill subdomain.
 
-v3.1.0 (11 Dec 2026): the evidence-first parcel and title reassessment is the primary view. The former financial model is archived and marked superseded.
+## Current purpose
 
-1. **The double comb** (hero, plain SVG drawn by the page's JS from `data/damages.json`): the upper comb's teeth point up, one per
-   party that gained (height = £ mid, whiskers = low/high); the lower comb's teeth point down, one per head of the family's loss.
-   Coloured connectors run from each loss to the gainer(s) it is claimed from (stroke width = share). Hatched teeth are estimates;
-   pale-red loss teeth carry "causation to be proven". Tap a tooth: method, inputs, facts with source links, low/mid/high.
-   Totals sit at each comb's end. Gains (disgorgement) and losses (compensation) are alternatives and are never added.
-2. **Two scenarios**: the analyst build-up (low/mid/high) beside the Restitutionary Brief v3 mid-case (£195.5m, Section IV.A
-   heads and one-line bases only), with a written reconciliation and a per-head gap table.
-3. **The negotiation schedule**: one row per (party, loss head) from each head's allocation, grouped by party, with the party's
-   compensation share, its gain, the higher of the two as the opening figure, the legal basis and evidence links. The legal test
-   for setting the 1987 judgment aside is quoted verbatim inside `<section data-verbatim="legal-test">` (the one place the gate
-   stands aside).
-4. **The ticket desk** (below): chalkboards, tickets, the "What if the case reopens?" switch and the double-entry ledger, whose
-   lines are now the ten analyst loss heads at mid (re-tallied; books balance both ways).
+Old Bill is an evidence-first research page for the Great House Farm (Tŷ Mawr) parcel and title history, possession proceedings, registrations and the 1987 appeal. It is not a damages valuation, a finding of liability or a determination that any person acted dishonestly.
 
-One disclaimer line at the top only: "Draft for legal review — a starting schedule for negotiation, not an assessment by a court."
+The former financial model dated 22 October 2026 remains in the repository and generated data solely as a historical audit trail. It is marked superseded, collapsed by default in the interface and must not be presented as the current value of a claim, loss or gain. There is no current aggregate or allocation of liability.
 
-Static site: `public/` (Cloudflare Pages project `bucklerfamily-oldbill`, datro branch `oldbill`). Built by `tools/build.py`
-(tickets, ledger, gate) which imports `tools/damages.py` (gains, losses, allocations, brief scenario, reconciliation; every
-figure computed from stated inputs and index values) plus `tools/template.html`. `tools/export.py` writes the lawyers' copy
-(Markdown + PDF) from the same data.
+## Current parcel model
 
-## Rebuild
-    python3 tools/build.py      # public/index.html + data/tickets.json, ledger.json, damages.json
-    python3 tools/export.py     # damages-schedule-draft.md / .pdf (offline copy; not published)
-The build fails on a banned word, a hedge phrase or a withheld name in public text (outside the legal-test section), if debits and
-credits do not balance in either state, if the ledger does not equal the losses comb mid total, if anything priced fails to move
-across when the case reopens, if a low/mid/high is out of order, or if a loss head's allocation does not total 100%.
+| Identifier | Working description | Status |
+|---|---|---|
+| A1 | Northern woodland / wider northern ground | Working parcel, boundaries to be overlaid |
+| A2 | Manor farmhouse and garden | Separate historic registration and main 1987 appeal subject |
+| B | Eastern fields | The surviving DBDT/123/7 plan appears to concern this parcel |
+| C | South-east / southern green ground, later associated with VG41 | Provisional; extent and title remain unresolved |
 
-## data/damages.json (schema oldbill-damages/1)
-- `parties{key}`: `name, short, colour, gainer` (true = a tooth on the upper comb), `route` (legal route), `compensation{low,mid,high}`
-  (sum of its allocated shares), `disgorgement{low,mid,high}` (its gain tooth, or null).
-- `gains[]`: `id` (G-…), `party, party_name, label, what, v{low,mid,high}, estimate, method, inputs[[label,value]], facts[[text,source]], sources[]`.
-- `losses[]`: `id` (L-…), `label, head, v{low,mid,high}, estimate, causation` (null or "to be proven"), `method, inputs, facts,
-  alloc{party: % }` (totals 100), `maps_to[]` (the gainers among alloc = the connectors), `legal, sources[]`.
-- `rows[]`: the negotiation schedule, one per (party, loss head): `party, party_name, head, what, share, v{}, legal, route, causation, evidence[]`.
-- `totals.gains / totals.losses`: `{low, mid, high}`. `brief.heads[]`: `head, amount, basis, analyst[], analyst_mid, gap_note`; `brief.range`.
-- `reconciliation[]` (paragraphs), `indices` (CDKO, CPI, Vale HPI values used), `bank_mean`, `interest_rate`, `sources{}`.
+The parcel labels are research identifiers until the original deeds, schedules and plans are plotted on a common scale.
 
-## data/tickets.json (schema oldbill-tickets/1)
-- `rubric.bands[]`: `key, name, lo, hi, colour, example` — fixed point bands from 1 to 1,000,000.
-- `rubric.multipliers[]`: `key, x, why`; `cap` 1,000,000.
-- `tickets[]`: `id` (T-000 original ticket, W-nn orders against the family, R-nn Team Institutions), `team`, `date`, `date_label`, `desk`,
-  `desk_name`, `band`, `issued_to` (institution or role), `what`, `detail`, `base`, `multipliers[]`, `points`, `cancelled`,
-  `reversible` + `reissue_to`, `sources[]`; the original ticket also has `fine` and `calibration`.
-- `summary`: board totals `now` and `reopened`, books totals, counts.
+## Instrument distinction
 
-## data/ledger.json (schema oldbill-ledger/1)
-- `entries[]`: `id, group` (`heads` = the ten analyst loss heads at mid | `nil` = orders with no £ yet), `head, account, amount`
-  (GBP, mid), `low, high, estimate, causation, nil, basis` (the method), `sources[]`, `alloc{}`, `status` (`borne` | `contingent`),
-  `borne_by`, `liable_now`, `liable_if_reopened` (the parties and shares), `postings[]` (Dr `Borne:Team-Williams:<head>`,
-  Cr `Caused:<head>`), `reopen_postings[]` (Dr `Liable:Team-Regime:<party>` by the head's allocation, Cr `Borne:Team-Williams:<head>`).
-- `parties[]`: `party, account, route`. `summary`: `books` (Dr, Cr per state), `heads_total`, `priced_total`.
+- **1938 WGR reversionary conveyance:** establishes what land and rights Western Ground Rents actually acquired, if the original deed and plan confirm it.
+- **18 May 1939 DBDT/123/7 tenancy agreement:** a tenancy instrument, not a freehold conveyance. Its surviving plan appears to relate to Parcel B. It cannot alone establish the extent of the 1938 freehold reversion or the 1969 transfer.
+- **December 1969 WGR–BP Pension Trust transfer:** the 1987 judgment records that it included the farmhouse and garden. The original deed and plan remain essential.
+- **23 May 1975 BP Pension Trust–BP Properties conveyance:** must be compared with the 1969 deed and the WA240304 registration material.
 
-## Adding or changing a figure
-Change the inputs in `tools/damages.py` (never a total by hand), rebuild, export, publish. A new gainer needs a record source;
-gains are for institutions and companies only. Tickets: append to `R` or `ORDERS` in `tools/build.py`.
+The ITV Wales statement about a 1969 freehold purchase is an attributed report. It must be compared with the deed, 1971 abstract and 1975 conveyance. The judgment's 1969 recital is material counter-evidence to a simple theory that the 1969 purchase covered only Parcel B.
 
-© the Williams-Buckler family of Tŷ Mawr. Licence: https://bucklerfamily.estate/licence/
+## Registration and court chronology
 
-## Ledger (Beancount, 23 Oct 2026)
-The historic ledger section renders from `ledger/main.beancount`: plain-text Beancount using the same ledger engine as
-`bucklerfamily.estate/accounts/` (GBP; renamed roots `Borne` / `Caused` / `Liable` so it never mixes with cash; one transaction per
-loss head with its basis, low/high, allocation and sources as metadata; reopen postings as separate `#reopen` transactions
-linked `^L-xxx`). `tools/build.py` loads it with Beancount and takes the books totals from bean-query; a copy is served at
-`/ledger/main.beancount`. After a figure change in `tools/damages.py`:
-`python3 tools/to_beancount.py && bean-check ledger/main.beancount && python3 tools/build.py` (requirements.txt).
-The build stops if the ledger's heads no longer match the damages schedule. Sync with accounts.: see SYNC.md on the accounts branch.
+The 1987 judgment records BP Properties as registered proprietor of the whole farm from November 1982. The current registration record separately identifies WA231076 (30 November 1982), WA240304 (23 February 1983, farmhouse and garden) and an application dated 2 February 1987 to amalgamate the two titles. These entries may be reconcilable. The historical registers, filed plans, application documents, effective amalgamation date and 1986–87 court bundle are needed to establish how.
 
-## Own data store (repo split, 7 Nov 2026)
+The 1987 appeal was expressly confined to the farmhouse and garden. The remainder of the 1955 possession order was not challenged on that appeal. The judgment is therefore not a parcel-by-parcel determination of the wider land.
 
-public/data/central.json is this webapp's own store: id, kind, title, date_display, date_sort, status and page from the
-central catalogue for the record IDs cited in public/data/tickets.json, ledger.json and damages.json. On 7 Nov 2026 13 IDs
-are cited; 6 are in the central catalogue (EV-0025, EV-0032, EV-0080, EV-0122, EV-0153, EV-0159) and 7 are not yet
-(EV-0244, EV-0245, EV-0274, EV-0276, EV-0288, EV-0290, EV-0293; listed under not_in_central and picked up on the first
-run after they are added there). tools/sync_central.py fills it read-only from
-https://bucklerfamily.estate/api/catalogue/<id>, run by .github/workflows/sync-central.yml every 6 hours (cron
-35 */6) and on demand. It is derived: never edit it by hand, and tools/build.py does not touch it. Served at
-/oldbill/data/central.json; the page itself is unchanged for now (the site's page edit freeze is on).
+The 1971 statute is the Land Registration and Land Charges Act 1971, which amended the indemnity scheme under the Land Registration Act 1925. WA231076 and WA240304 were first-registration applications under the Land Registration Act 1925; “1983” is an application year, not a Land Registration Act 1983. Section 70 of the 1925 Act dealt with specified limitation and actual-occupation rights. The judgment discussed the possible effect if Mary had acquired title by adverse possession, but did not decide that she had.
 
-— Sion's Tab agent
+## Build and data flow
+
+- `tools/damages.py` contains the historical numerical model and the current structured reassessment.
+- `tools/build.py` generates the public HTML page and its ticket, ledger, damages and reassessment JSON files.
+- `tools/template.html` is the page template. Keep it synchronised with generated `public/index.html`.
+- `tools/sync_central.py` reads the apex API at `https://bucklerfamily.estate/api/catalogue/` and updates the derived read-only `public/data/central.json`.
+- `ledger/main.beancount` and `public/ledger/main.beancount` are the superseded historic ledger only.
+- `tools/export.py` exports the current `REASSESSMENT.md`; it no longer exports the old monetary schedule as current.
+
+### Rebuild
+
+```sh
+python3 tools/to_beancount.py
+bean-check ledger/main.beancount
+python3 tools/build.py
+python3 tools/export.py
+```
+
+The build verifies ledger consistency and rejects specified editorial terms from public output, apart from the verbatim legal-test section. Its balancing checks establish arithmetic consistency only; they do not prove title, liability, causation, valuation or entitlement.
+
+## Acceptance checks
+
+- Current public display is evidence-first and gives no current aggregate.
+- Previous financial figures are marked superseded everywhere they remain.
+- A1 / A2 / B / provisional C are the only current parcel identifiers.
+- 1939 tenancy scope, 1938 reversion, 1969 sale, 1975 transfer, first registrations, amalgamation application and appeal scope are kept distinct.
+- Apex URLs only; no Old Bill, Cedwyn, accounts or research subdomain links.
+- Public JSON, embedded page data and the structured reassessment remain synchronised.
