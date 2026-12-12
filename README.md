@@ -1,23 +1,25 @@
-# Old Bill — Who Gained, Who Lost
+# Old Bill — public hold
 
-The Old Bill app presents a draft damages schedule, ticket desk and double-entry cost ledger for Great House Farm (Tŷ Mawr). It is a research and legal-review working document, not a court assessment or a finding of liability.
+The Old Bill public route is on hold. The former working page has been withdrawn from this source branch and replaced with a neutral, non-indexable holding page. The private working model is not part of this repository's current source tree.
 
-**Canonical public address:** https://bucklerfamily.estate/oldbill/ . Do not use or publish an Old Bill subdomain.
+## Source and publication
 
-## Source and deployment
+- Repository: `unclehowell/cedwyn-oldbill`, branch `main`.
+- Public route: `https://bucklerfamily.estate/oldbill/`.
+- The central `unclehowell/bucklerfamily-estate` build assembles this repository's `public/` directory.
+- Changes on a feature branch do not affect the live website. Merging this repository alone does not prove production publication; the central build and live route must be checked separately.
+- No production deployment, DNS change, route change or history rewrite is part of this branch.
 
-This repository's `main` branch is the authoritative source for the app. The central `bucklerfamily.estate` split-repository registry assigns it to `/oldbill/` with `public/` as the published root. The active central `unclehowell/bucklerfamily-estate` build assembles this app from its dedicated repository `main` branch; a change merged here does not, by itself, publish the site.
+## Retained material
 
-The old `unclehowell/cedwyn:oldbill` branch is a legacy compatibility/build mirror, not the editing source. Site publication is controlled by `unclehowell/bucklerfamily-estate`'s `.github/workflows/build.yml` workflow (historical display name: `build-cedwyn`) and its `site` branch. `unclehowell/cedwyn` is the retired central repository and is not the active build source. Do not edit the mirror or publish directly from this repository.
+The current branch retains the separate public ticket-source index and dated current-costs CSV. They are not linked from the holding page. Review them independently before any future reactivation of this app.
 
-## Build and data
+## Safety checks
 
-- `python3 tools/build.py` validates the ledger and schedule, writes `public/index.html`, and regenerates `public/data/tickets.json`, `ledger.json` and `damages.json` from the source tables in `tools/build.py` and the page structure in `tools/template.html`.
-- `tools/sync_central.py` refreshes `public/data/central.json` from the read-only central catalogue API. That file is derived and must not be edited by hand.
-- `public/current-costs.csv` is a dated activity log. A row marked “to confirm” is not a monetary value and must not be converted into one without a supported hour count or fee record.
+Run:
 
-## Editorial and calculation controls
+```sh
+python3 -m unittest discover -s tests
+```
 
-The £24/hour rate is the stated Civil Procedure Rules, Practice Direction 46, paragraph 3.4 rate used in this working schedule; it is not evidence that any particular hours were incurred. Keep unrecorded hours and fees as “to confirm”. The arithmetic checks establish internal consistency only. They do not prove title, liability, causation, valuation, entitlement or the legal merits of any proposed claim. Evidence references must remain traceable, and catalogue descriptions must not be presented as documents read.
-
-Generated files under `public/` should be kept in sync with their source template and build script. When editing page structure, update `tools/template.html` and regenerate or identically update `public/index.html`; verify the resulting page and its JSON links after the unified site build.
+The legacy public damages generator and its associated public working artifacts have been removed from the current branch. Do not recreate or re-publish them from this repository.
