@@ -1,28 +1,10 @@
 # Changelog
 
-## [3.0.3] - 2026-11-29
+## 2026-12-12 — Public hold
 
-### Fixed
-- Static headline and scoreboard figures now show an em dash until JavaScript calculates them; no invented zero values are shown on first paint or with JavaScript disabled.
-- Added a screen-reader-only page heading and a no-JavaScript explanation; separated the two scoreboard headings from their subtitles.
-- Kept the ticket and ledger links same-site and added the generated damages data file. The unified build assembles the complete `public/` directory, including `public/data/`.
-
-### Updated
-- Refreshed the South Wales Police status note to 29 November 2026. It records only the EV-0802 / EV-0835 catalogue references for SAR 1293/26, preserves the separate unresolved-access status of internal review 1188/26, and does not infer the outcome of FOI 1264/26 after its stated deadline.
-- No damages values, ticket allocations, ledger entries, or legal conclusions were changed. Uncosted time remains “to confirm”.
-
-## [3.0.2] - 2026-10-25
-
-### Changed
-- Ingredients, not conclusions: the display label "Team Regime" is now "Team Institutions" (page, ledger notes, template, build). Data keys and ledger account names unchanged. — Sion's Tab agent
-
-## [3.0.1] - 2026-10-24
-
-### Improved
-- Add high-contrast `:focus-visible` treatment for links, buttons, summaries and controls so the double-comb chart and ticket desk are easier to use by keyboard.
-- Keep the schedule explicitly labelled as draft for legal review; gains and losses remain alternative measures, not a total to be added together.
-
-### Validated
-- Recomputed sums from `damages.json`: gains low/mid/high and losses low/mid/high match the published totals.
-- All 10 loss allocations sum to 100%; the ledger’s heads total matches the loss mid total (£4,538,472); the current and reopened books balance.
-- This validates internal arithmetic only, not the legal merits, valuations, causation or liability assumptions.
+- Replaced the public Old Bill working page with a neutral, non-indexable holding page.
+- Removed the generated public working schedule and its associated generator, template and export artifacts from the current source branch.
+- Disabled the legacy builder so it cannot regenerate the withdrawn page.
+- Retained the separate ticket-source index and current-costs CSV; neither is linked from the holding page.
+- Added a regression test and GitHub Actions workflow for the public-hold state.
+- This is a source-branch change only. No merge, production build, deployment, DNS change, route change or Git-history rewrite was performed.
