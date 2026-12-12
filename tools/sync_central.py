@@ -3,14 +3,12 @@
 Read-only against the central catalogue (https://cedwyn.bucklerfamily.estate/api/catalogue, read as paged list requests). data/central.json is a
 derived cache: never edit it by hand; the central catalogue stays the single source of truth. The file is rewritten only
 when a record it holds changed, and a run that can read fewer than half of the records leaves it as it was.
-Old Bill: the record IDs come from public/data/tickets.json, ledger.json and damages.json (the files tools/build.py writes
-the page from), so a new source cited there is picked up on the next run with no hand-kept list. Run by .github/workflows/sync-central.yml every
-6 hours. — Sion's Tab agent"""
+Old Bill: only the retained public ticket-source index is scanned for catalogue IDs. Private working calculations and the former ledger outputs are not part of this public sync. Run by .github/workflows/sync-central.yml every 6 hours. — Sion's Tab agent"""
 import json, re, sys, time, datetime, pathlib, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = 'https://cedwyn.bucklerfamily.estate/api/catalogue/'
 FIELDS = ('id', 'kind', 'title', 'date_display', 'date_sort', 'status', 'page')
-NEEDS = ['public/data/tickets.json', 'public/data/ledger.json', 'public/data/damages.json']   # the files whose record IDs this webapp shows
+NEEDS = ['public/data/tickets.json']   # retained public ticket-source records only
 OUT = ROOT / 'public' / 'data' / 'central.json'   # served beside the other data files at /oldbill/data/central.json
 ids = set()
 for f in NEEDS:
