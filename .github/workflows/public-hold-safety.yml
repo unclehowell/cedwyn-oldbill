@@ -1,0 +1,38 @@
+name: Public hold safety
+
+on:
+  pull_request:
+    paths:
+      - "public/**"
+      - "tools/**"
+      - "ledger/**"
+      - "tests/**"
+      - "README.md"
+      - "APP-README.md"
+      - "CHANGELOG.md"
+      - ".github/workflows/public-hold-safety.yml"
+  push:
+    branches: [main]
+    paths:
+      - "public/**"
+      - "tools/**"
+      - "ledger/**"
+      - "tests/**"
+      - "README.md"
+      - "APP-README.md"
+      - "CHANGELOG.md"
+      - ".github/workflows/public-hold-safety.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  public-hold:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify public hold
+        run: python3 -m unittest discover -s tests
