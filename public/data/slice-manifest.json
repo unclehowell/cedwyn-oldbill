@@ -1,0 +1,41 @@
+{
+ "app": "oldbill",
+ "route": "/oldbill/",
+ "canonical": "https://bucklerfamily.estate/oldbill/",
+ "mirror": "https://unclehowell.github.io/cedwyn-oldbill/",
+ "mirror_status": "not yet enabled (404 checked 2026-12-27); workflow prepared, Pages setting owed",
+ "public_hold": true,
+ "hold_note": "Working money schedule withdrawn 2026-12-12; guard tests in tests/test_public_hold.py must keep passing. No money figures on the public page.",
+ "slice": {
+  "file": "public/data/central.json",
+  "source": "https://cedwyn.bucklerfamily.estate/api/catalogue",
+  "fields": [
+   "id",
+   "kind",
+   "title",
+   "date_display",
+   "date_sort",
+   "status",
+   "page"
+  ],
+  "count": 7,
+  "record_ids": [
+   "EV-0025",
+   "EV-0080",
+   "EV-0122",
+   "EV-0153",
+   "EV-0159",
+   "EV-0244",
+   "EV-0245"
+  ],
+  "synced_utc": "2026-12-12T09:54:04Z",
+  "sha256": "b32921d6fbedf3b8b119e366d7a6baccab4ba12c38776deb8d3ce0df2ac5abfc",
+  "sync": "tools/sync_central.py via .github/workflows/sync-central.yml every 6 hours, read-only, rewrites only on change",
+  "needs": [
+   "public/data/tickets.json"
+  ]
+ },
+ "reconstructability": "Union of every webapp slice (id+fields above) rebuilds the central catalogue rows those apps cite; this slice contributes its 7 records. Full-centre rebuild needs every app's manifest, not this one alone.",
+ "client_cache": "Static page, no script (hold test forbids it): browser HTTP cache only. When the hold lifts, add versioned fetch of data/central.json with localStorage fallback.",
+ "as_of": "2026-12-27"
+}
